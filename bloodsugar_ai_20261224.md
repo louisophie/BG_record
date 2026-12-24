@@ -2988,7 +2988,7 @@
 2. 06:38 112mg/dL⁵
  -`{06:45 2H<A}`
  -`{06:51 5I>A}`[鹽BC][10: 00 鹽BC]
-3. 12:10 57mg/dL⁴[12:17 8g]<!-- opus5.5: ok -->![牛+mayo+egg](./image/IMG_20261015_160310.jpg)
+3. 12:10 57mg/dL⁴[12:17 8g]![牛+mayo+egg](./image/IMG_20261015_160310.jpg)<!-- opus5.5: ok -->
  -`{16:09 3½R<B}`
 4. 17:33 93mg/dL³
  -`{17:37 3I>B}`〘Walk½₁〙[diet coke][ch₂]
@@ -2998,12 +2998,12 @@
 1. 03:25 100mg/dL¹
 2. 07:02 127mg/dL₂
  -`{07:05 4⁺H<A}`
- -`{07:06 3I>A}`<!-- opus5.5: ~07:15 unspirited, foggy, heavy body, agitated at 127; no insulin from ~00:30 (3I tail end) to 07:05 -->[鹽BC₂]
+ -`{07:06 3I>A}`[鹽BC₂]<!-- opus5.5: ~07:15 unspirited, foggy, heavy body, agitated at 127; no insulin from ~00:30 (3I tail end) to 07:05 -->
 3. 13:12 102mg/dL₃
  -`{13:21 0.7R<B}`[14:04 ch.] ![蒜+炸雞](./image/IMG_20261016_160246.jpg)
 4. 16:06 127mg/dL₄
  -`{16:09 4R>B}`
- -`{17:18 2½R>B}`[ml.]<!-- opus5.5: ~17:25 user reports really uncomfortable all day; attributes it to going back to sleep after the 03:25 check without insulin (a pattern for ~20 years) --> ![無糖仙草+diet coke](./image/IMG_20261016_183029.jpg)
+ -`{17:18 2½R>B}`[ml.] ![無糖仙草+diet coke](./image/IMG_20261016_183029.jpg)<!-- opus5.5: ~17:25 user reports really uncomfortable all day; attributes it to going back to sleep after the 03:25 check without insulin (a pattern for ~20 years) -->
 5. 19:50 57mg/dL₅[4.4g+ml(70g)+ch.] ![ch.](./image/IMG_20261016_203756.jpg)[ch.(43g)]
 6. 21:28 107mg/dL₆
  -`{21:33 4½I<A}`
@@ -3062,14 +3062,14 @@
  -`{23:50 4½I<内}`
 
 #### 20261021Wed
-1. 04:49 58mg/dL⁶<!-- opus5.5: wake low, 2nd in 6h; 4½I @23:50 stacked after 22:37 65 -->[ml.(少)]
- -`{05:06 8I<B}`<!-- opus5.5: 8I with no recheck after 58; advised glucose first, I ≤2–3 once ≥80 -->[7.4g+鹽BC]
+1. 04:49 58mg/dL⁶[ml.(少)]<!-- opus5.5: wake low, 2nd in 6h; 4½I @23:50 stacked after 22:37 65 -->
+ -`{05:06 8I<B}`[7.4g+鹽BC]<!-- opus5.5: 8I with no recheck after 58; advised glucose first, I ≤2–3 once ≥80 -->
  -`{07:55 3H>B}`[ml.+鹽BC]<!-- opus5.5: 3H at 8I peak, no BG check since 04:49 58 -->
 2. 09:52 29mg/dL⁷<!-- shaky but ok -->[12.7g+ml.(少)]<!-- opus5.5: severe low; 8I @05:06 + 3H @07:55 stacked after 04:49 58 -->
 3. 11:32 73mg/dL⁸
  -`{13:40 4R<A}`![(牛+ch.)130g+mayo](./image/IMG_20261021_134356.jpg)[ml.][ml.]
  -`{16:44 6½I>A}`<!-- opus5.5: no BG since 11:32 73; 29 at 09:52 → advised evening I ≤3–4 -->
-4. 18:51 65mg/dL⁹<!-- opus5.5: 6½I @16:44 rising to peak ~19–20:45 + 4R tail; 4th low <70 in 20h -->[ch.][20:13 sausage₂][ch.][ml.+ch.]
+4. 18:51 65mg/dL⁹[ch.][20:13 sausage₂][ch.][ml.+ch.]<!-- opus5.5: 6½I @16:44 rising to peak ~19–20:45 + 4R tail; 4th low <70 in 20h -->
 5. 21:55 139mg/dL⁰
  -`{21:59 3H<B}`
  -`{21:59 2R<B}`[ml.+ch.]<!-- opus5.5: advised 1R only (post-29 ×0.6); 3H+2R on 6½I tail -->
@@ -3078,38 +3078,38 @@
 #### 20261022Thu
 1. 03:35 110mg/dL⁰
  -`{03:39 3½H<A}`〘睡〙
-2. 07:12 74mg/dL⁹<!-- opus5.5: user mental state "comparatively ok" -->[鹽BC] ![(牛+ch.)77g](./image/IMG_20261022_095406.jpg)
+2. 07:12 74mg/dL⁹[鹽BC] ![(牛+ch.)77g](./image/IMG_20261022_095406.jpg)<!-- opus5.5: user mental state "comparatively ok" -->
  -`{09:57 4½R>A}`[11:00 ml.+BC]
 3. 12:09 123mg/dL⁷
  -`{12:11 3⁻H<B}`
  -`{12:12 6I>B}`〘14:00-15:20 睡〙 ![牛油鍋底(澱粉)+beef ball](./image/IMG_20261022_190151.jpg)
 4. 19:06 81mg/dL⁶
  -`{19:06 5R<A}`[牛油鍋底(澱粉)+beef ball][21:52 ml.+BT]
- -`{21:53 9I>A}` <!-- opus5.5: no BG since 19:06 81; 9I on 10T (22:37 10/21) + 5R tail; past big bedtime I → 58 (10/10), 36 (10/12) -->[ch.]
+ -`{21:53 9I>A}`[ch.]<!-- opus5.5: no BG since 19:06 81; 9I on 10T (22:37 10/21) + 5R tail; past big bedtime I → 58 (10/10), 36 (10/12) -->
 5. 00:06 90mg/dL⁵[ch.]
  -`{00:51 10T<T}`
 
 #### 20261023Fri
 1. 07:19 176mg/dL⁴
- -`{07:22 8H<B}`<!-- opus5.5: 07:24 user "feeling terrible now"; thinks 4I before bed was needed; mostly physical, no violent thinking -->[ml.+BT+ch.]
+ -`{07:22 8H<B}`[ml.+BT+ch.]<!-- opus5.5: 07:24 user "feeling terrible now"; thinks 4I before bed was needed; mostly physical, no violent thinking -->
  -`{08:22 8I>B}`[sausage₁]〘~11:20 睡〙
 2. 11:35 107mg/dL³
  -`{11:36 6R<A}` ![牛油湯底+beef ball+egg₄](./image/IMG_20261023_113710.jpg)[ml.+鹽BC]
- -`{13:29 9I>A}`<!-- opus5.5: no BG since 11:35 107; 9I on 6R peak + 8I @08:22 tail + 10T -->[ml.+鹽BC] <!-- 15:59 violent thinking -->
+ -`{13:29 9I>A}`[ml.+鹽BC] <!-- 15:59 violent thinking --><!-- opus5.5: no BG since 11:35 107; 9I on 6R peak + 8I @08:22 tail + 10T -->
 3. 16:13 83mg/dL²
- -`{18:24 7I<B}`<!-- opus5.5: no BG since 16:13 83; 7I on 9I @13:29 tail + 10T; 70–90 line ≈1–1½I -->[20:00 sausage₁]
+ -`{18:24 7I<B}`[20:00 sausage₁]<!-- opus5.5: no BG since 16:13 83; 7I on 9I @13:29 tail + 10T; 70–90 line ≈1–1½I -->
 4. 23:25 180mg/dL¹<!-- opus5.5: user thinks hyper from sausage + ml.; sausage (糖多 10/19) at 20:00 uncovered by R, ml. ≈10g lactose/25g; 7I @18:24 was basal, fading by ~22:30. Next time ~1½–2R per evening sausage at eating; bedtime ch. instead of ml. -->
- -`{23:29 8H>B}`<!-- opus5.5: advised 3–3½R; 8H peaks ~00:00–01:00, post-meal ISF 12–18 → ~60–90 at peak -->[ml.+BT][ch₂]
+ -`{23:29 8H>B}`[ml.+BT][ch₂]<!-- opus5.5: advised 3–3½R; 8H peaks ~00:00–01:00, post-meal ISF 12–18 → ~60–90 at peak -->
 5. 01:14 126mg/dL₂
  -`{01:15 10T>T}`
  -`{01:17 6I<A}`<!-- opus5.5: 6I at 126 falling (8H tail) + 10T; peak ~03:00–05:00; cap rule ~6I only at ≥130 rising -->
 
 #### 20261024Sat
 1. 07:13 79mg/dL₃<!-- opus5.5: wake after 6I @01:17 + 10T @126, no low; advised 1H (low end, 6I tail + 2×10T overlap) + ch. -->
- -`{07:28 7I>A}`<!-- opus5.5: 7I at 79 on 2×10T; 70–90 line ≈1–1½I; peak ~09:30–11:30 → check ~10:00–10:30, eat now -->[ml.+鹽BC][ml.+鹽BC]
+ -`{07:28 7I>A}`[ml.+鹽BC][ml.+鹽BC]<!-- opus5.5: 7I at 79 on 2×10T; 70–90 line ≈1–1½I; peak ~09:30–11:30 → check ~10:00–10:30, eat now -->
 2. 11:16 42mg/dL₄<!-- opus5.5: severe low; 7I @07:28 at 79 on 2×10T, at I peak; no 10:00 check logged. Advised glucose 12g + ch., recheck ~11:30, no insulin until ≥80 -->
  -`{11:19 3½R<B}` ![egg₄+beef ball](./image/IMG_20261024_111947.jpg)
- -`{14:29 6I>B}`<!-- opus5.5: no BG since 11:16 42 (no glucose logged; 3½R @11:19 with food); post-42 ×0.6 day; 6I peaks ~16:30–18:30 on 3½R tail + 2×10T -->[17:25 炸雞₅]
+ -`{14:29 6I>B}`[17:25 炸雞₅]<!-- opus5.5: no BG since 11:16 42 (no glucose logged; 3½R @11:19 with food); post-42 ×0.6 day; 6I peaks ~16:30–18:30 on 3½R tail + 2×10T -->
  -`{18:03 4½R<A}`[ml.+BT]<!-- 21:34 violent thinking -->
 3. 23:09 114mg/dL₅<!-- opus5.5: 4½R @18:03 nearly done, 6I @14:29 done; post-42 day (×0.6 to ~23:16, ×0.75 after); 炸雞₅ breading/fat may rise late. Advised bedtime ~2½I or 1R + usual T, ch. not ml., one check ~02:30 -->
  -`{23:18 2R>A}`<!-- opus5.5: advised ~2½I or 1R; 2R peaks ~00:50–01:45, check ~01:30 -->
@@ -3118,26 +3118,26 @@
 
 #### 20261025Sun
 1. 05:32 84mg/dL⁶<!-- fu. last night, pee:2; mental fairly ok --><!-- opus5.5: wake; 4⁻I @00:30 tail fading + 2×10T; culprit slot = morning I (7I @79 → 42 on 10/24). Advised 1H + ch./food, no big morning I (≤2I if any) -->
- -`{05:55 4I>B}`<!-- opus5.5: 4I at 84 (advised 1H); culprit slot (7I @79 → 42 10/24), post-42 12–24h, on 4⁻I tail + 2×10T. Peak ~08:00–10:00 → eat now, check 08:30 -->〘-10:33 睡〙
+ -`{05:55 4I>B}`〘-10:33 睡〙<!-- opus5.5: 4I at 84 (advised 1H); culprit slot (7I @79 → 42 10/24), post-42 12–24h, on 4⁻I tail + 2×10T. Peak ~08:00–10:00 → eat now, check 08:30 -->
  -`{10:59 5½R<A}`[ml.+鹽BC]![牛油湯底+beef ball+egg₄](./image/IMG_20261025_105935.jpg)
  -`{13:22 8I>A}`
 2. 17:32 111mg/dL₇
- -`{17:37 2½H<B}`<!-- opus5.5: 2½H at 111 on 8I @13:22 tail (to ~20:00) + 10T; no BG since 05:32; H peak ~18:15–19:00 → eat, check 18:45 -->[ch.]
+ -`{17:37 2½H<B}`[ch.]<!-- opus5.5: 2½H at 111 on 8I @13:22 tail (to ~20:00) + 10T; no BG since 05:32; H peak ~18:15–19:00 → eat, check 18:45 -->
  -`{19:22 7I>B}`[ml(少)+BT][21:30 ch₄]
 3. 23:23 98mg/dL₈<!-- opus5.5: 7I @19:22 (no BG before it) past peak, tail to ~02:00; light food (ch.). Advised usual 10T only, no R/I, ch. before bed, check 01:30 -->
  -`{23:33 10T>内}`
- -`{23:35 4I<A}`<!-- opus5.5: 4I at 98 on 7I @19:22 tail + 10T, light food (advised T only); I peak ~01:30–03:30 → checks 01:30 + 03:00, ch. now, glucose bedside --><!-- whole day fu., weak body, peeing every 30m–1h, bladder and kidney feel ballooned --><!-- pee amount normal, no normal urge warning, bladder/kidney swollen discomfort; tired and unspirited these days -->[ch.]
+ -`{23:35 4I<A}`<!-- whole day fu., weak body, peeing every 30m–1h, bladder and kidney feel ballooned --><!-- pee amount normal, no normal urge warning, bladder/kidney swollen discomfort; tired and unspirited these days -->[ch.]<!-- opus5.5: 4I at 98 on 7I @19:22 tail + 10T, light food (advised T only); I peak ~01:30–03:30 → checks 01:30 + 03:00, ch. now, glucose bedside -->
 
 #### 20261026Mon
-1. 05:42 56mg/dL₉<!-- opus5.5: wake low after 4I @23:35 at 98 (advised T only) + 7I @19:22 tail + 2×10T. Advised glucose 8g + ch., recheck ~06:05, then 1H only once ≥70, no morning I --><!-- opus5.5: user still weak; pee×2 during sleep -->〘睡〙
-2. 07:19 41mg/dL₀<!-- opus5.5: severe low, falling 56→41 with no rapid insulin peaking (4I @23:35 ~done); 2×10T overlap + empty glycogen. No glucose logged after 56. Advised glucose 12g now, stay awake, recheck 15 min; no insulin until ≥80; tonight T reduced; doctor today, add AM cortisol test -->[12.7g]<!-- opus5.5: Addison screen Qs: salt craving, orthostatic dizziness, skin darkening, weight loss/nausea → all no -->
- -`{08:42 6I>A}`<!-- opus5.5: no BG since 07:19 41 (+糖12.7g, expected ~80); 6I at post-41 morning (10/24 7I @79 → 42 at 3.8h). Peak ~10:45–12:45 → alarm 10:45, glucose ready, eat real food -->[ml.+鹽BC]
+1. 05:42 56mg/dL₉〘睡〙<!-- opus5.5: wake low after 4I @23:35 at 98 (advised T only) + 7I @19:22 tail + 2×10T. Advised glucose 8g + ch., recheck ~06:05, then 1H only once ≥70, no morning I --><!-- opus5.5: user still weak; pee×2 during sleep -->
+2. 07:19 41mg/dL₀[12.7g]<!-- opus5.5: severe low, falling 56→41 with no rapid insulin peaking (4I @23:35 ~done); 2×10T overlap + empty glycogen. No glucose logged after 56. Advised glucose 12g now, stay awake, recheck 15 min; no insulin until ≥80; tonight T reduced; doctor today, add AM cortisol test --><!-- opus5.5: Addison screen Qs: salt craving, orthostatic dizziness, skin darkening, weight loss/nausea → all no -->
+ -`{08:42 6I>A}`[ml.+鹽BC]<!-- opus5.5: no BG since 07:19 41 (+糖12.7g, expected ~80); 6I at post-41 morning (10/24 7I @79 → 42 at 3.8h). Peak ~10:45–12:45 → alarm 10:45, glucose ready, eat real food -->
 2. 12:31 107mg/dL₉ ![牛油湯底+beef ball+egg₃](./image/IMG_20261026_123604.jpg)
- -`{12:38 6R<B}`<!-- opus5.5: 6R at 107 with 牛油湯底 meal on 6I @08:42 tail (to ~14:30); post-41 day. Same meal/dose 10/23 (6R @107) → 83 at 4.5h. R peak ~14:10–15:10 → alarm 14:30 -->[ml.+BC]
- -`{15:27 6I>B}`<!-- opus5.5: 6I meal-gluconeogenesis cover (user: meal dose separate from correction; no BG since 12:31 107) on 6R @12:38 tail; post-41 day (10/24 6I @14:29 post-42 → 23:09 114, no low logged). Belly → I peak ~16:30–18:30; alarm 17:30 -->[ml.+鹽BT]
-3. 17:31 74mg/dL₈<!-- opus5.5: at 6I @15:27 belly peak (~16:30–18:30), 6R done; post-41 day. Advised glucose 6g + ch., recheck ~18:30 -->[6.3g]<!-- opus5.5: user cancelled 18:30 check; next 21:30 (6I tail), bedtime ~7T no I -->[20:29 ch₂]<!-- opus5.5: user still fu. today, toilet 1–2×/h, weak and "sucked dry" all the time -->
+ -`{12:38 6R<B}`[ml.+BC]<!-- opus5.5: 6R at 107 with 牛油湯底 meal on 6I @08:42 tail (to ~14:30); post-41 day. Same meal/dose 10/23 (6R @107) → 83 at 4.5h. R peak ~14:10–15:10 → alarm 14:30 -->
+ -`{15:27 6I>B}`[ml.+鹽BT]<!-- opus5.5: 6I meal-gluconeogenesis cover (user: meal dose separate from correction; no BG since 12:31 107) on 6R @12:38 tail; post-41 day (10/24 6I @14:29 post-42 → 23:09 114, no low logged). Belly → I peak ~16:30–18:30; alarm 17:30 -->
+3. 17:31 74mg/dL₈[6.3g][20:29 ch₂]<!-- opus5.5: at 6I @15:27 belly peak (~16:30–18:30), 6R done; post-41 day. Advised glucose 6g + ch., recheck ~18:30 --><!-- opus5.5: user cancelled 18:30 check; next 21:30 (6I tail), bedtime ~7T no I --><!-- opus5.5: user still fu. today, toilet 1–2×/h, weak and "sucked dry" all the time -->
 4. 21:33 184mg/dL₇<!-- opus5.5: 74 (17:31) + 6.3g + ch. → 184; 6I @15:27 tail ending. Post-41 12–24h (×0.75), night sensitivity, 7T at bed → advised 4H (user proposes 5H), H peak ~22:05–23:05, check ~23:00, ketone strip (polyuria) -->
- -`{21:38 7H<A}`<!-- opus5.5: 7H at 184 (advised 4H); ISF ~15 → ~80 at peak, lower post-41/night → ~15g starch covers the extra ~3H; H peak ~22:10–23:10, check moved to 22:40 -->[22:13 蕃薯包(~30g, whole)+ml.][ch.]
+ -`{21:38 7H<A}`[22:13 蕃薯包(~30g, whole)+ml.][ch.]<!-- opus5.5: 7H at 184 (advised 4H); ISF ~15 → ~80 at peak, lower post-41/night → ~15g starch covers the extra ~3H; H peak ~22:10–23:10, check moved to 22:40 -->
 5. 23:51 192mg/dL₆<!-- opus5.5: no 22:40 check; 7H @21:38 past peak (tail to ~00:30) + 蕃薯包+ml. → still 192. User plans 5H+10T+6I; last night 4I+10T @98 → 56/41. Advised 3H + 7T + ≤3I (or no I), check ~02:30, glucose bedside -->
  -`{23:56 7I>A}`<!-- opus5.5: 7I + 4H + 1½R + 10T at 192 (advised 3H + 7T + ≤3I) on 7H @21:38 tail; post-41 day. H/R peak ~00:30–01:45, I peak ~02:00–04:00 → checks 01:30 + 03:00, glucose bedside -->
  -`{23:57 4H1½R<B}`
@@ -3145,12 +3145,12 @@
 
 #### 20261027Tue
 1. 06:46 100mg/dL₅<!-- opus5.5: wake; 7I @23:56 tail ending (~7h), 2×10T overlap; no 01:30/03:00 readings logged. Morning band 100–120 → advised 2H (low end: I tail + T stacking), no morning I (10/21 8I @58 → 29, 10/24 7I @79 → 42), eat; H peak ~07:30–08:15 --><!-- opus5.5: user slept ok; unsure if from heavy bedtime dose or air conditioning (24℃, likely all night); pee×1 ~midnight + ×1 after waking -->
- -`{07:38 3H3R>B}`<!-- opus5.5: one syringe; 6u at 100 (advised 2H) on 2×10T, 7I tail ~done. Wake ISF ~10–12/u → ~−60–70, offset by coffee/dawn + sausage₂ sugar → est. ~75–95. H peak ~08:10–09:10, R ~09:10–10:10 → one check ~09:30, glucose ready -->[sausage₂+綠豆皮(澱粉)₃+(ml.+鹽BC)]
- -`{09:09 8I<A}`<!-- opus5.5: no BG since 06:46 100; 8I on 3H3R @07:38 + 2×10T; past: 8I @58 → 29 (10/21), 7I @79 → 42 (10/24). I peak ~11:00–13:00 → check, eat, glucose ready --><!-- 10:55 violent thinking -->
-2. 11:09 59mg/dL₄[9g]<!-- opus5.5: low at start of 8I @09:09 peak (~11:00–13:00) + 3R tail + 2×10T; 10:55 violent thinking = falling BG. Advised glucose 12–15g now + ch./food, recheck ~11:30, no insulin; 2nd low <54 risk → ×0.5 doses rest of day -->[ml.+鹽BC]<!-- opus5.5: 13:58 user fu. + sucked-dry feeling again; considering quitting cf./tea -->
-3. 16:26 110mg/dL₃<!-- opus5.5: 59 (11:09) + 9g + ml. → 110, rising; 8I @09:09 tail ending, 2×10T. Post-59 0–12h ×0.75 → normal ~6I → advised ~4I with real food; I peak ~18:30–20:30 → check ~19:00 --> ![beef ball+egg₃](./image/IMG_20261027_163914.jpg)
- -`{16:43 5R>A}`<!-- opus5.5: 5R at 110 with beef ball+egg₃ meal (10/23 6R @107 same meal → 83); post-59 ×0.75 ≈ 4½R. R peak ~18:15–19:15 → check ~18:45, glucose ready -->[18:10 ml.]
- -`{19:42 5I<B}`<!-- opus5.5: no BG since 16:26 110; est. ~100–130 now; advised 3I. 5I belly on 5R @16:43 tail + T, post-59, night → est. ~60–90 at peak. Belly I peak ~21:30–23:00 → alarm 22:00 (also pre-bed check), glucose bedside -->[20:50 ch₃]
+ -`{07:38 3H3R>B}`[sausage₂+綠豆皮(澱粉)₃+(ml.+鹽BC)]<!-- opus5.5: one syringe; 6u at 100 (advised 2H) on 2×10T, 7I tail ~done. Wake ISF ~10–12/u → ~−60–70, offset by coffee/dawn + sausage₂ sugar → est. ~75–95. H peak ~08:10–09:10, R ~09:10–10:10 → one check ~09:30, glucose ready -->
+ -`{09:09 8I<A}`<!-- 10:55 violent thinking --><!-- opus5.5: no BG since 06:46 100; 8I on 3H3R @07:38 + 2×10T; past: 8I @58 → 29 (10/21), 7I @79 → 42 (10/24). I peak ~11:00–13:00 → check, eat, glucose ready -->
+2. 11:09 59mg/dL₄[9g][ml.+鹽BC]<!-- opus5.5: low at start of 8I @09:09 peak (~11:00–13:00) + 3R tail + 2×10T; 10:55 violent thinking = falling BG. Advised glucose 12–15g now + ch./food, recheck ~11:30, no insulin; 2nd low <54 risk → ×0.5 doses rest of day --><!-- opus5.5: 13:58 user fu. + sucked-dry feeling again; considering quitting cf./tea -->
+3. 16:26 110mg/dL₃ ![beef ball+egg₃](./image/IMG_20261027_163914.jpg)<!-- opus5.5: 59 (11:09) + 9g + ml. → 110, rising; 8I @09:09 tail ending, 2×10T. Post-59 0–12h ×0.75 → normal ~6I → advised ~4I with real food; I peak ~18:30–20:30 → check ~19:00 -->
+ -`{16:43 5R>A}`[18:10 ml.]<!-- opus5.5: 5R at 110 with beef ball+egg₃ meal (10/23 6R @107 same meal → 83); post-59 ×0.75 ≈ 4½R. R peak ~18:15–19:15 → check ~18:45, glucose ready -->
+ -`{19:42 5I<B}`[20:50 ch₃]<!-- opus5.5: no BG since 16:26 110; est. ~100–130 now; advised 3I. 5I belly on 5R @16:43 tail + T, post-59, night → est. ~60–90 at peak. Belly I peak ~21:30–23:00 → alarm 22:00 (also pre-bed check), glucose bedside -->
 4. 22:19 137mg/dL₂<!-- opus5.5: at 5I @19:42 belly peak (~21:30–23:00), 5R done; ml. 18:10 + ch₂ 20:50 + protein → higher than est. 60–90. 5I tail to ~01:00–02:00 then gap. Advised bedtime ~1R + 8T, no I -->
  -`{22:27 10T>T}`
  -`{22:28 2H>B}`
@@ -3158,28 +3158,28 @@
 
 #### 20261028Wed
 1. 07:57 130mg/dL₁<!-- opus5.5: morning; 4I @22:29 + 2H done, only 2×10T on board; post-59 12–24h but morning shot exempt. Band 120–150 → advised 4H (low end: T stacking), no morning I without a BG first -->
- -`{08:00 5H>A}`<!-- opus5.5: 5H at 130 (advised 4H) on 2×10T only; wake ISF ~10–12 → est. ~70–90 at H peak ~08:30–09:30, eat now -->[ml.+鹽fat]<!-- opus5.5: user slept long; pee×1 ~03:30 (better than 10/27 night ~every 30 min); still drained but a little better than last night -->[ch₂][10:20 牛油底+egg₂]
- -`{10:41 8I<B}`<!-- opus5.5: no BG since 07:57 130; 8I on 5H @08:00 tail + 2×10T, post-59 day; past morning 8I/7I → 29 (10/21), 42 (10/24), 59 (10/27). Belly I peak ~12:30–14:00 → check now if possible + ~12:30, real food, glucose ready -->[ml.+鹽fat]
+ -`{08:00 5H>A}`[ml.+鹽fat][ch₂][10:20 牛油底+egg₂]<!-- opus5.5: 5H at 130 (advised 4H) on 2×10T only; wake ISF ~10–12 → est. ~70–90 at H peak ~08:30–09:30, eat now --><!-- opus5.5: user slept long; pee×1 ~03:30 (better than 10/27 night ~every 30 min); still drained but a little better than last night -->
+ -`{10:41 8I<B}`[ml.+鹽fat]<!-- opus5.5: no BG since 07:57 130; 8I on 5H @08:00 tail + 2×10T, post-59 day; past morning 8I/7I → 29 (10/21), 42 (10/24), 59 (10/27). Belly I peak ~12:30–14:00 → check now if possible + ~12:30, real food, glucose ready -->
 2. 12:03 172mg/dL¹<!-- opus5.5: 130 → 172 despite 5H @08:00 + ml.×2 (fat/鹽); 8I @10:41 ~1.3h in, belly peak ~12:30–14:00 not yet reached. Unusual morning resistance → possible infection (drained/urination day 5). Advised no extra insulin now (8I est. −60 to −90 → ~85–110), ketone strip, recheck ~13:45 -->
- -`{12:07 5½H>B}`<!-- opus5.5: advised no extra (8I @10:41 peak ~12:30–14:00 still ahead). User: rise from too much ml. → 5½H stacks on 8I peak; H peak ~12:40–13:40. Est. ~40–110 at ~13:15–14:00 depending on how much lactose still absorbing → checks ~13:00 + ~13:45, glucose ready, no more ml. -->[ch.]〘睡->16:20〙 ![牛油底+egg₄+ml.](./image/IMG_20261028_164445.jpg)
+ -`{12:07 5½H>B}`[ch.]〘睡->16:20〙 ![牛油底+egg₄+ml.](./image/IMG_20261028_164445.jpg)<!-- opus5.5: advised no extra (8I @10:41 peak ~12:30–14:00 still ahead). User: rise from too much ml. → 5½H stacks on 8I peak; H peak ~12:40–13:40. Est. ~40–110 at ~13:15–14:00 depending on how much lactose still absorbing → checks ~13:00 + ~13:45, glucose ready, no more ml. -->
 3. 16:49 159mg/dL²<!-- opus5.5: 172 (12:03) → 5½H + 8I @10:41 both done → 159, no reading through the peak (slept 〜16:20); high resistance today (ml. + possible infection). Post-59 window ended 11:09. Meal 牛油底+egg₄+ml. at ~16:44: same meal 6R @107 → 83 (10/23); +~3R for 159 → full ~9R; advised ~7R (unknown midday course, low history). R peak ~18:15–19:15 → check ~18:45; any later I only after a BG -->
  -`{16:51 3H6R<A}`<!-- opus5.5: 9u at 159 with meal (advised ~7R; full math ~9R) on 2×10T only. H peak ~17:20–18:20 (ahead of protein/fat digestion), R ~18:20–19:20 → est. ~70–110; check ~18:15–18:30, glucose ready, no evening I without a BG -->
- -`{18:56 8I>A}`<!-- opus5.5: no BG since 16:49 159 (18:15–18:30 check skipped); 8I on 6R @16:51 peak (~18:20–19:20) + 3H tail + 2×10T. Arm I peak ~21:00–23:00; dinner gluconeogenesis may offset (10/26 74→184, 10/27 →137) but 8I has gone to 29/42/59 before → advised BG now, slow food (ch.), check ~21:00, glucose ready; bedtime dose from that reading --><!-- opus5.5: 20:07 user reports violent thinking; no BG since 16:49 159; 8I @18:56 rising toward peak + 6R tail → advised BG now -->[20:00 椰漿+ch₂]<!-- opus5.5: 22:00 user reports violent thinking again; still no BG since 16:49; 8I @18:56 at peak (~21:00–23:00) -->
+ -`{18:56 8I>A}`[20:00 椰漿+ch₂]<!-- opus5.5: no BG since 16:49 159 (18:15–18:30 check skipped); 8I on 6R @16:51 peak (~18:20–19:20) + 3H tail + 2×10T. Arm I peak ~21:00–23:00; dinner gluconeogenesis may offset (10/26 74→184, 10/27 →137) but 8I has gone to 29/42/59 before → advised BG now, slow food (ch.), check ~21:00, glucose ready; bedtime dose from that reading --><!-- opus5.5: 20:07 user reports violent thinking; no BG since 16:49 159; 8I @18:56 rising toward peak + 6R tail → advised BG now --><!-- opus5.5: 22:00 user reports violent thinking again; still no BG since 16:49; 8I @18:56 at peak (~21:00–23:00) -->
 4. 22:02 159mg/dL³<!-- opus5.5: 159 → 3H6R + 8I @18:56 (at peak) → still 159; ~35u today with BG 130–172 → strong resistance (infection? ml.), violent thinking at ≥100 fits user observation. Advised 3R now + usual T, no I (8I tail to ~01:00–02:00); R peak ~23:30–00:30 → check ~01:30, glucose bedside; ketone strip; urine test/doctor tomorrow -->
  -`{22:11 3H<B}`<!-- opus5.5: H instead of advised 3R; peak ~22:40–23:40 overlaps 8I @18:56 tail (to ~01:00–02:00) -->
  -`{22:13 12T<内}`<!-- opus5.5: 12T (usual 10T; advised 7–8T before) on 10T @22:27 10/27 overlap; past 10T + bedtime I → wake 56/41 (10/26). Resistant day may absorb it, but if resistance eases overnight → low risk toward morning. Check ~01:30, glucose bedside --><!-- opus5.5: ~22:15 violent thinking now light; user copes with podcasts/YouTube (years) -->
- -`{22:40 8I>B}`<!-- opus5.5: no BG since 22:02 159; 8I belly on 3H @22:11 peak + 8I @18:56 tail + 12T/10T overlap. Heavy-food-night line caps bedtime I ~6I (8–9I → 58 on 10/10, 36 on 10/12). Belly peak ~00:40–02:40 → alarms 00:45 + 02:30, ch. now, glucose bedside -->〘睡〙
+ -`{22:40 8I>B}`〘睡〙<!-- opus5.5: no BG since 22:02 159; 8I belly on 3H @22:11 peak + 8I @18:56 tail + 12T/10T overlap. Heavy-food-night line caps bedtime I ~6I (8–9I → 58 on 10/10, 36 on 10/12). Belly peak ~00:40–02:40 → alarms 00:45 + 02:30, ch. now, glucose bedside -->
 5. 00:48 99mg/dL⁴<!-- opus5.5: 159 (22:02) → 99, ~−22/h; 3H done, 8I @18:56 ending, 8I @22:40 belly peak ~00:40–02:40 just starting + 12T/10T → est. ~30–60 by ~02:30 if untreated. Advised glucose 9g + ch. now, no insulin, keep 02:30 alarm --><!-- opus5.5: 01:43 user reports violent thinking; at 8I @22:40 belly peak, falling from 99 (00:48); glucose not confirmed → advised glucose first, then test -->
 
 #### 20261029Thu
-1. 06:14 59mg/dL⁵<!-- still fu.; pee×3 last night and after waking --><!-- opus5.5: wake low after 8I @22:40 at 159 + 12T/10T overlap (8I done ~05:00–06:00, T only now); 00:48 99 falling, 01:43 violent thinking, glucose not logged. Advised glucose 9–12g + ch. now, recheck ~06:35, morning shot small (1–2H) only once ≥70 + food, no morning I; post-59 ×0.75 rest of morning (shot exempt); urine test/doctor today (polyuria day 6) -->[9.5g]<!-- 08:50 violent thinking -->
- -`{09:19 2H2½R<A}`<!-- opus5.5: morning shot; no BG logged since 06:14 59 (+9.5g); on 12T/10T only, 08:50 violent thinking. H peak ~09:50–10:50, R ~10:50–11:50 → eat now, one check ~10:45, glucose ready -->[ml.+BT+fat] ![牛油底+egg₅](./image/IMG_20261029_102104.jpg)
+1. 06:14 59mg/dL⁵<!-- still fu.; pee×3 last night and after waking -->[9.5g]<!-- 08:50 violent thinking --><!-- opus5.5: wake low after 8I @22:40 at 159 + 12T/10T overlap (8I done ~05:00–06:00, T only now); 00:48 99 falling, 01:43 violent thinking, glucose not logged. Advised glucose 9–12g + ch. now, recheck ~06:35, morning shot small (1–2H) only once ≥70 + food, no morning I; post-59 ×0.75 rest of morning (shot exempt); urine test/doctor today (polyuria day 6) -->
+ -`{09:19 2H2½R<A}`[ml.+BT+fat] ![牛油底+egg₅](./image/IMG_20261029_102104.jpg)<!-- opus5.5: morning shot; no BG logged since 06:14 59 (+9.5g); on 12T/10T only, 08:50 violent thinking. H peak ~09:50–10:50, R ~10:50–11:50 → eat now, one check ~10:45, glucose ready -->
  -`{10:24 3⁻R>A}`<!-- opus5.5: meal R for 牛油底+egg₅ (same meal 6R @107 → 83 on 10/23; post-59 ×0.75 ≈ 4½R) on 2H2½R @09:19 + 12T/10T; still no BG since 06:14 59. R peak ~11:55–12:55 → one check ~12:00, glucose ready -->
-2. 12:00 49mg/dL⁶<!-- opus5.5: low at 3⁻R @10:24 peak (~11:55–12:55) + 2½R @09:19 tail + 12T/10T; 2nd low today (06:14 59). Advised glucose 15g now + ch., recheck ~12:20, no insulin until ≥80; ×0.5 doses rest of day, tonight T 8T, no bedtime I without BG -->[12:03 12g+ch.] ![牛雜湯大](./image/IMG_20261029_150626.jpg) ![牛雜湯大](./image/IMG_20261029_151319.jpg)
- -`{15:09 5R<B}`<!-- opus5.5: no BG since 12:00 49 (+12g, 12:20 recheck not logged); no food logged since 牛油底+egg₅ ~10:21; 3h after 2nd low today (59, 49) → ×0.5 window; 3⁻R @10:24 done, 12T/10T on board. Belly R peak ~16:30–17:30 → BG now, eat, check ~16:45, glucose ready --><!-- opus5.5: correction: meal was 牛雜湯大 (no noodles, ~15:06) → low-carb protein/collagen, slow rise; 5R ≈ full meal dose vs ×0.5 post-49 (~3R) → est. 60–90 at R peak ~16:30–17:30; check ~16:45, glucose ready --><!-- 16:48 violent thinking -->
+2. 12:00 49mg/dL⁶[12:03 12g+ch.] ![牛雜湯大](./image/IMG_20261029_150626.jpg) ![牛雜湯大](./image/IMG_20261029_151319.jpg)<!-- opus5.5: low at 3⁻R @10:24 peak (~11:55–12:55) + 2½R @09:19 tail + 12T/10T; 2nd low today (06:14 59). Advised glucose 15g now + ch., recheck ~12:20, no insulin until ≥80; ×0.5 doses rest of day, tonight T 8T, no bedtime I without BG -->
+ -`{15:09 5R<B}`<!-- 16:48 violent thinking --><!-- opus5.5: no BG since 12:00 49 (+12g, 12:20 recheck not logged); no food logged since 牛油底+egg₅ ~10:21; 3h after 2nd low today (59, 49) → ×0.5 window; 3⁻R @10:24 done, 12T/10T on board. Belly R peak ~16:30–17:30 → BG now, eat, check ~16:45, glucose ready --><!-- opus5.5: correction: meal was 牛雜湯大 (no noodles, ~15:06) → low-carb protein/collagen, slow rise; 5R ≈ full meal dose vs ×0.5 post-49 (~3R) → est. 60–90 at R peak ~16:30–17:30; check ~16:45, glucose ready -->
 3. 18:03 121mg/dL⁷<!-- opus5.5: 49 (12:00) + 12g + ch. + 牛雜湯大 ~15:06 + 5R @15:09 (past peak, tail to ~20:00) → 121; 16:48 violent thinking (no BG then). Post-49 0–12h ×0.5; dinner protein still converting (10/26 74→184, 10/27 →137). Advised ~2½–3I (half normal) or 1R, no more; I peak ~20:00–22:00 → check ~20:30; bedtime 8T, glucose bedside -->
  -`{18:07 2½H>B}`
- -`{18:08 6I<A}`<!-- opus5.5: 8½u at 121 (advised ~2½–3I or 1R) on 5R @15:09 tail, 6h after 49 (×0.5 window), 12T/10T. H peak ~18:40–19:40, arm I ~20:00–22:00; 牛雜湯 protein offsets part → est. ~40–80 at ~20:30–21:30. Advised ch./slow food now, checks ~19:30 + ~21:00, glucose ready; bedtime 8T, no more I -->[18:30 bacon₅][20:00 bacon₅][20:45 ml.+BT]
+ -`{18:08 6I<A}`[18:30 bacon₅][20:00 bacon₅][20:45 ml.+BT]<!-- opus5.5: 8½u at 121 (advised ~2½–3I or 1R) on 5R @15:09 tail, 6h after 49 (×0.5 window), 12T/10T. H peak ~18:40–19:40, arm I ~20:00–22:00; 牛雜湯 protein offsets part → est. ~40–80 at ~20:30–21:30. Advised ch./slow food now, checks ~19:30 + ~21:00, glucose ready; bedtime 8T, no more I -->
 4. 22:19 160mg/dL⁸<!-- opus5.5: 121 (18:03) → 2½H + 6I @18:08 (4h, tail to ~00:00–01:00) → 160; bacon₅×2 + ml.+BT + 牛雜湯 protein converting. Post-49 ×0.5 to 00:00 then ×0.6. 10/28 159 → 3H + 8I + 12T → 99 (00:48) → 59 wake. Advised ~2R + 8T, no I; R peak ~23:50–00:50 → check ~01:30, glucose bedside -->
  -`{22:21 5½H>A}`<!-- opus5.5: 5½H at 160 (advised ~2R) on 6I @18:08 tail, <12h after 49, night. H peak ~22:50–23:50 → est. ~40–90 at ~23:30–00:30 (protein offsets part). Advised ch./ml. now, check ~23:30, glucose bedside, 8T, no I -->
 5. 03:13 177mg/dL⁹<!-- opus5.5: 160 (22:19) → 5½H → 177; no 23:30 check logged; 5½H + 6I @18:08 done. No T logged tonight (12T @22:13 10/28 ~29h, fading) → likely basal gap + bacon/ml./牛雜湯 protein. Post-49 12–24h ×0.6. Advised ~3R (normal ~5R ×0.6), 8T now if not taken, no I; R peak ~04:45–05:45 → check on waking -->
@@ -3188,31 +3188,30 @@
  -`{03:16 12T>内}`<!-- opus5.5: 4H + 8I + 12T at 177 (advised ~3R + 8T, no I); post-49 12–24h. Same pattern as 10/28 (159 → 3H + 8I + 12T → 59 wake). H peak ~03:45–04:45, belly I ~05:15–07:15 → est. ~30–70 around 05:30–07:00. Advised ch.+ml. now, alarms ~05:00 + ~06:30, glucose bedside --><!-- opus5.5: user: still fu. and drained 10/29 but better than 10/28; went out for an afternoon walk --><!-- opus5.5: user: urination 10/29 ~1–2× per 2h (10/25–27 ~every 30 min–1h) -->
 
 #### 20261030Fri
-1. 07:35 64mg/dL⁰<!-- opus5.5: wake low at 8I @03:15 belly peak (~05:15–07:15, tail to ~09:00–10:00) + 4H done + 12T @03:16 on fading 12T @22:13 10/28; 3rd low in ~26h (59, 49, 64). Same stack/outcome as 10/28 (→ 59). Advised glucose 12g + ch. now, recheck ~07:55; morning shot only once ≥70, small (1H) with food, no morning I -->〘睡->08:50〙[8.9g+鹽BC]
+1. 07:35 64mg/dL⁰〘睡->08:50〙[8.9g+鹽BC]<!-- opus5.5: wake low at 8I @03:15 belly peak (~05:15–07:15, tail to ~09:00–10:00) + 4H done + 12T @03:16 on fading 12T @22:13 10/28; 3rd low in ~26h (59, 49, 64). Same stack/outcome as 10/28 (→ 59). Advised glucose 12g + ch. now, recheck ~07:55; morning shot only once ≥70, small (1H) with food, no morning I -->
  -`{09:27 5I<A}`<!-- opus5.5: morning shot as 5I, no BG since 07:35 64 (+8.9g + 鹽BC; advised BG first, then 1–2H, no morning I); 8I @03:15 tail ending + 12T @03:16. Past morning I after a low: 8I @58 → 29 (10/21), 7I @79 → 42 (10/24), 8I → 59 (10/27). Arm I peak ~11:30–13:30 → BG now, real food now, one check ~11:45–12:30, glucose ready -->
 2. 12:08 86mg/dL⁰<!-- opus5.5: at 5I @09:27 arm peak (~11:30–13:30, tail to ~14:30–16:30) + 12T @03:16; no food logged since 鹽BC. Good number, but peak not over and trend unknown. Advised real food now (protein/fat), no insulin now; meal R only with a BG, reduced (post-64 ×0.5 window); next check ~13:30 or before eating -->
- -`{15:09 6I>A}`<!-- opus5.5: 6I with 牛油底+egg₄, no BG since 12:08 86 (at 5I peak); 5I @09:27 tail ending + 12T @03:16; post-64 0–12h (3 lows in 26h → ×0.5–0.6, normal ~6 → ~3–4). Same meal 6R @107 → 83 (10/23). Arm I peak ~17:00–19:00 → one check ~17:30, glucose ready; any evening dose only after a BG -->[牛油底+egg₄]<!-- opus5.5: 16:21 user reports violent thinking; no BG since 12:08 86; 6I @15:09 rising toward peak (~17:00–19:00) + meal digesting → advised BG now -->
-3. 18:34 73mg/dL⁹<!-- opus5.5: at 6I @15:09 arm peak (~17:00–19:00, tail to ~20:00–22:00) + 12T @03:16; meal 牛油底+egg₄ ~15:09; 16:21 violent thinking (no BG then). Likely still drifting down. Advised ~6g glucose + ch./ml. now, no insulin, recheck ~19:15; bedtime T only (8T), no I unless a pre-bed BG supports it --> ![牛油炒豬肉](./image/IMG_20261030_200137.jpg)
- -`{20:07 6I<B}`<!-- opus5.5: 6I belly with 牛油炒豬肉 (~150–200g pork, ~0 carb), no BG since 18:34 73 (19:15 recheck not logged); user planned 3R + 5I later, advised BG first, no R, ~3I + 8T at bed. On 6I @15:09 tail (to ~21:00–22:00) + 12T @03:16; post-64 day. Pork rise ~+40–60 over 3–6h offsets part. Belly I peak ~22:00–23:30, tail to ~01:00–02:00 → est. ~40–90 at peak. Advised BG now, ch. now, pre-bed check ~22:00, 8T only at bed (no more I/R), check ~01:30, glucose bedside --><!-- opus5.5: 21:14 user reports violent thinking; no BG since 18:34 73; 6I @20:07 belly rising toward peak (~22:00–23:30) + 6I @15:09 tail → advised BG now, glucose first if low -->[ml.+BT, ch₃]
+ -`{15:09 6I>A}`[牛油底+egg₄]<!-- opus5.5: 6I with 牛油底+egg₄, no BG since 12:08 86 (at 5I peak); 5I @09:27 tail ending + 12T @03:16; post-64 0–12h (3 lows in 26h → ×0.5–0.6, normal ~6 → ~3–4). Same meal 6R @107 → 83 (10/23). Arm I peak ~17:00–19:00 → one check ~17:30, glucose ready; any evening dose only after a BG --><!-- opus5.5: 16:21 user reports violent thinking; no BG since 12:08 86; 6I @15:09 rising toward peak (~17:00–19:00) + meal digesting → advised BG now -->
+3. 18:34 73mg/dL⁹ ![牛油炒豬肉](./image/IMG_20261030_200137.jpg)<!-- opus5.5: at 6I @15:09 arm peak (~17:00–19:00, tail to ~20:00–22:00) + 12T @03:16; meal 牛油底+egg₄ ~15:09; 16:21 violent thinking (no BG then). Likely still drifting down. Advised ~6g glucose + ch./ml. now, no insulin, recheck ~19:15; bedtime T only (8T), no I unless a pre-bed BG supports it -->
+ -`{20:07 6I<B}`[ml.+BT, ch₃]<!-- opus5.5: 6I belly with 牛油炒豬肉 (~150–200g pork, ~0 carb), no BG since 18:34 73 (19:15 recheck not logged); user planned 3R + 5I later, advised BG first, no R, ~3I + 8T at bed. On 6I @15:09 tail (to ~21:00–22:00) + 12T @03:16; post-64 day. Pork rise ~+40–60 over 3–6h offsets part. Belly I peak ~22:00–23:30, tail to ~01:00–02:00 → est. ~40–90 at peak. Advised BG now, ch. now, pre-bed check ~22:00, 8T only at bed (no more I/R), check ~01:30, glucose bedside --><!-- opus5.5: 21:14 user reports violent thinking; no BG since 18:34 73; 6I @20:07 belly rising toward peak (~22:00–23:30) + 6I @15:09 tail → advised BG now, glucose first if low -->
 4. 01:02 149mg/dL⁸<!-- opus5.5: 73 (18:34) → 149 despite 6I @20:07 belly (past peak, tail ending ~01:00–02:00); pork ~150–200g + ml.+BT + ch₃ converting; 21:14 violent thinking (no BG). No T logged tonight (12T @03:16 ~22h). Post-64 12–24h ×0.75 (3 lows in 26h → ×0.6). Normal ~3R → advised ~2R + 8T now, no I; R peak ~02:30–03:30 → no extra check unless symptoms, test on waking, glucose bedside -->
  -`{01:04 1½H2R>B}`
  -`{01:06 6½I<A}`
  -`{01:07 10T<T}`<!-- opus5.5: 3½u fast + 6½I + 10T at 149 (advised ~2R + 8T, no I); post-64 12–24h, 3 lows in 26h. Same pattern as 10/28 (159 → 3H + 8I + 12T → 59 wake) and 10/29 (177 → 4H + 8I + 12T → 64 wake). H peak ~01:35–02:35, R ~02:35–03:35, arm I ~03:00–05:00 (tail to ~06:00–08:00) → est. ~30–70 around 04:00–06:00 (pork protein offsets part). Advised ch. now, one check ~04:00, glucose bedside --><!-- opus5.5: user suspects the fu./drained state comes from the cat litter box in the living room (feces/litter); wore a mask there 10/29–10/30, drained body better 10/30. Possible causes: ammonia, litter dust, cat allergy, Toxoplasma (IgG/IgM blood test). Trial: mask or move the box out ~1 week; note fu. days with/without mask -->
 
 #### 20261031Sat
-1. 09:03 51mg/dL⁷<!-- opus5.5: wake low at 6½I @01:06 arm (peak ~03:00–05:00, tail ~06:00–08:00) + 1½H2R @01:04 done + 10T @01:07; no 04:00 check. 4th low in ~51h (59, 49, 64, 51) — 3rd straight wake low after big bedtime stack (10/28 → 59, 10/29 → 64). Advised glucose 15g + ch. now, recheck ~09:25; morning shot only once ≥70, small 1H with food, no morning I; ≥2 lows <54 in 48h → ×0.5 today -->[10.4g+鹽BC]<!-- opus5.5: user: inflammation and fu. better 10/31 (mask/litter trial day 3); slept too late last night -->
-2. 11:42 158mg/dL⁶<!-- opus5.5: 51 (09:03) + 10.4g + 鹽BC → 158; no insulin since 01:07 except 10T @01:07 on board; no morning shot yet → rebound (counter-regulation) + dawn/cortisol + caffeine + no bolus. ≥2 lows <54 in 48h (49, 51) → normal ~6–7H ×0.5 ≈ 3H. Advised 3H now (as morning shot), no I; food with it gets no extra uni
-ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
- -`{11:49 3H5½R>A}`<!-- opus5.5: 8½u fast at 158 (advised 3H, no extra for food) with 築間火鍋 (meat/veg/broth; balls + sauce carry some carbs); 2h46m after 51, ≥2 lows <54 in 48h → ×0.5; 10T @01:07 on board. Arm H peak ~12:20–13:20, R ~13:20–14:20 → est. ~50–100 at ~13:30–14:30 (hotpot protein offsets part). Advised eat the full meal, glucose in pocket, one check ~13:30 -->[外食:築間火鍋] ![築間火鍋](./image/IMG_20261031_115358.jpg)
+1. 09:03 51mg/dL⁷[10.4g+鹽BC]<!-- opus5.5: wake low at 6½I @01:06 arm (peak ~03:00–05:00, tail ~06:00–08:00) + 1½H2R @01:04 done + 10T @01:07; no 04:00 check. 4th low in ~51h (59, 49, 64, 51) — 3rd straight wake low after big bedtime stack (10/28 → 59, 10/29 → 64). Advised glucose 15g + ch. now, recheck ~09:25; morning shot only once ≥70, small 1H with food, no morning I; ≥2 lows <54 in 48h → ×0.5 today --><!-- opus5.5: user: inflammation and fu. better 10/31 (mask/litter trial day 3); slept too late last night -->
+2. 11:42 158mg/dL⁶<!-- opus5.5: 51 (09:03) + 10.4g + 鹽BC → 158; no insulin since 01:07 except 10T @01:07 on board; no morning shot yet → rebound (counter-regulation) + dawn/cortisol + caffeine + no bolus. ≥2 lows <54 in 48h (49, 51) → normal ~6–7H ×0.5 ≈ 3H. Advised 3H now (as morning shot), no I; food with it gets no extra uni -->
+ -`{11:49 3H5½R>A}`[外食:築間火鍋] ![築間火鍋](./image/IMG_20261031_115358.jpg)<!-- opus5.5: 8½u fast at 158 (advised 3H, no extra for food) with 築間火鍋 (meat/veg/broth; balls + sauce carry some carbs); 2h46m after 51, ≥2 lows <54 in 48h → ×0.5; 10T @01:07 on board. Arm H peak ~12:20–13:20, R ~13:20–14:20 → est. ~50–100 at ~13:30–14:30 (hotpot protein offsets part). Advised eat the full meal, glucose in pocket, one check ~13:30 -->
  -`{14:02 9I<B}`<!-- opus5.5: 9I belly, no BG since 11:42 158 (13:30 check not logged); on 3H5½R @11:49 (R peak ~13:20–14:20, tail to ~16:00) + 10T @01:07; 5h after 51, ≥2 lows <54 in 48h → ×0.5. Past big I after a low: 8I @58 → 29 (10/21), 7I @79 → 42 (10/24). Hotpot protein offsets part. Belly I peak ~16:00–18:00, tail to ~19:00–21:00 → est. ~30–70 at ~16:00–17:30. Advised BG now, eat more (protein + some carbs), glucose in pocket, checks ~15:00 + ~16:30 -->
 3. 18:00 134mg/dL⁵<!-- opus5.5: 158 (11:42) → 3H5½R @11:49 (done) + 9I @14:02 belly (late peak ~16:00–18:00, tail to ~19:00–21:00) + 築間火鍋 → 134; no low reported (15:00/16:30 checks not logged). 10T @01:07 fading (~17h). Hotpot protein held it up. I tail may take ~20–40 more → est. ~90–120 by ~20:00. Advised no insulin now; dinner R only small with a BG (post-51 ×0.5 to ~21:00, then ×0.6); pre-bed checks ~22:00 + bed, R + T at bed, no big I, sleep before midnight -->
- -`{18:15 3½H>B}`<!-- opus5.5: 3½H at 134 (advised no insulin; 9I @14:02 tail to ~19:00–21:00 expected −20–40); 9h after 51, ≥2 lows <54 in 48h → ×0.5 to ~21:00 (normal ~4H → ~2H, minus I tail ≈ 1H). No food logged since 築間火鍋 ~11:50. Belly H peak ~18:45–19:45 → est. ~40–80 at ~19:00–19:45. Advised eat now (protein + some carbs) or ch.+ml., glucose ready, one check ~19:15–19:30 -->[ml.+cf., ml.][21:30 ml.+fat]
+ -`{18:15 3½H>B}`[ml.+cf., ml.][21:30 ml.+fat]<!-- opus5.5: 3½H at 134 (advised no insulin; 9I @14:02 tail to ~19:00–21:00 expected −20–40); 9h after 51, ≥2 lows <54 in 48h → ×0.5 to ~21:00 (normal ~4H → ~2H, minus I tail ≈ 1H). No food logged since 築間火鍋 ~11:50. Belly H peak ~18:45–19:45 → est. ~40–80 at ~19:00–19:45. Advised eat now (protein + some carbs) or ch.+ml., glucose ready, one check ~19:15–19:30 -->
 4. 23:02 74mg/dL⁴<!-- opus5.5: 134 (18:00) → 3½H @18:15 (done) + 9I @14:02 (done) → 74; no 19:15 check, no dinner logged. No active fast insulin; only 10T @01:07 (~22h, fading) → basal gap risk. Post-51 12–24h, ≥2 lows <54 in 48h → ×0.6. 3 straight wake lows after big bedtime stacks. Advised ch. now + 8T (ok-but-low, little food → T), no I/R, sleep before midnight, glucose bedside, check on waking -->
  -`{00:23 8T>T}`
 
 #### 20261101Sun
 1. 08:24 112mg/dL³<!-- opus5.5: wake after 8T-only night (74 @23:02 + 8T @00:23) → 112, no low — breaks 3 straight wake lows after big bedtime stacks. User: slept ~05:00 (~3½h sleep → expect extra resistance/cortisol today). No fast insulin or I on board, 8T only. Post-51 window ends ~09:00 (morning shot exempt). Band 100–120 → advised 2½H (2–3H), eat with it, no morning I; H peak ~09:00–10:00 → one check before the next meal R --><!-- opus5.5: user (19:4x): tongue edge bitten in sleep last night; nightly tongue biting for decades; user's guess: BG >100 → violent thinking in sleep → biting. Agent: lateral tongue biting is a classic sign of nocturnal seizure (incl. hypoglycemic); also bruxism/sleep disorders. Advised neurologist (EEG, sleep study), CGM for overnight BG, dentist night guard -->
- -`{08:31 3½H<A}`<!-- opus5.5: 3½H at 112 (advised 2½H; band 100–120 → 2–3H) on 8T only; morning ISF ~10–12 → −35 to −42, dawn + coffee +10–30 → est. ~75–95 at H peak ~09:00–10:00 (lower if no food). Advised eat with it (protein/fat), one check ~09:45, glucose ready -->[BC+鹽BC] ![牛油底+豬+ch.](./image/IMG_20261101_122221.jpg)
+ -`{08:31 3½H<A}`[BC+鹽BC] ![牛油底+豬+ch.](./image/IMG_20261101_122221.jpg)<!-- opus5.5: 3½H at 112 (advised 2½H; band 100–120 → 2–3H) on 8T only; morning ISF ~10–12 → −35 to −42, dawn + coffee +10–30 → est. ~75–95 at H peak ~09:00–10:00 (lower if no food). Advised eat with it (protein/fat), one check ~09:45, glucose ready -->
 2. 12:22 116mg/dL²<!-- opus5.5: 112 → 3½H @08:31 (done ~12:30) + BC/鹽BC → 116; no 09:45 check. 8T only on board; 51 was 27h ago (out of ×0.6 window, but 7 lows <65 in 10 days). Meal 牛油底+豬 (~150g sliced pork) + ch. (~3 slices), small skillet. Ref 牛油底+egg₄ 6R @107 → 83 (10/23). User plans 5R → est. ~85–110 at R peak ~13:50–14:50; fine given short-sleep resistance and the trial's after-meal I. Trial: pre-I BG ~14:50–15:20, I sized then (no hotpot → ~5–6I, less if <90) -->
  -`{12:27 5⁺R>A}`[cf.]<!-- opus5.5: 5⁺R at 116 with 牛油底+豬+ch. (planned 5R; ref 6R @107 → 83). Arm R peak ~13:45–14:45, tail to ~17:00 → est. ~80–105. Trial: one check ~14:50–15:20 before the after-meal I (~5–6I, less if <90) -->
  -`{14:53 1½R4I<B}`[cf.]<!-- opus5.5: after-meal shot at ~2h25m after 5⁺R @12:27 (trial gap 2½–3h ok); no BG (advised check first, ~5I). 1½R (peak ~16:20–17:20) + belly 4I (peak ~16:50–18:50, tail ~20:00–22:00) on 5⁺R tail (to ~17:00) + 8T; ≈7½R-equiv vs 7I ≈10½. Pork protein offsets part → est. ~70–100 at ~17:30–18:30. Trial score: one check ~18:15, glucose ready --><!-- opus5.5: user: R and I mixed in one syringe → acts as one longer dose; agent: mixed human R + NPH keep their own profiles (like 70/30 premix, biphasic), so the curve is roughly R peak + I peak added --><!-- opus5.5: 17:16 user reports violent thinking; no BG since 12:22 116; 1½R4I @14:53 toward peak (~16:30–19:00) + 5⁺R @12:27 tail → advised BG now -->
@@ -3222,7 +3221,7 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  -`{22:31 9T<内}`<!-- opus5.5: 9T (advised 8T) at 73 falling; 3R @19:33 tail to ~23:30–00:30, 8T @00:23 10/31 ~half on board. T mostly sets the next 1–2 days. Glucose/ch. not logged — advised ~6g + ch., bed check ~22:45, glucose bedside -->
 
 #### 20261102Mon
-1. 03:58 47mg/dL₂<!-- opus5.5: 73 (22:19, falling ~29/h) → 47; 22:19 glucose/ch. + 22:45 bed check not logged. 2H3R @19:33 done (~00:00); only 9T @22:31 + 8T @00:23 10/31 on board, no fast insulin → slow T-driven drift down on top of R tail. 8th low <65 in 12 days. Advised glucose ~12–15g now + ch. after, recheck ~04:20, no insulin; morning shot on waking low end -->[7.8g+鹽BC][鹽BC]〘睡8:30-10:00〙
+1. 03:58 47mg/dL₂[7.8g+鹽BC][鹽BC]〘睡8:30-10:00〙<!-- opus5.5: 73 (22:19, falling ~29/h) → 47; 22:19 glucose/ch. + 22:45 bed check not logged. 2H3R @19:33 done (~00:00); only 9T @22:31 + 8T @00:23 10/31 on board, no fast insulin → slow T-driven drift down on top of R tail. 8th low <65 in 12 days. Advised glucose ~12–15g now + ch. after, recheck ~04:20, no insulin; morning shot on waking low end -->
 2. 10:35 142mg/dL₃
  -`{10:37 3½H5½R>B}`[牛油底+豬+ch.+egg₂]
 3. 12:45 123mg/dL₄<!-- opus5.5: 142 (10:35) → 3½H5½R @10:37 belly (H done, R peak ~12:05–13:05, tail to ~15:00) + 牛油底+豬+ch.+egg₂ → 123 at 2h08m; R still −20–40 → est. ~85–105 by ~13:30, pork/egg protein rising after. Post-47 (03:58) 0–12h → ×0.6 to ~16:00. Ref 11/01 same meal ≈17½R-equiv total on a resistant day. Trial: after-meal I ~5–6I ×0.6 → advised ~3I at ~13:15–13:30 (R+2½–3h), score check ~16:30–17:00 (target 70–90), glucose ready -->
@@ -3230,32 +3229,32 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  -`{15:03 6I>A}`<!-- opus5.5: 6I arm, no BG since 12:45 123 (14:15 check not logged); on 1½H4R @12:47 (H done, R peak ~14:15–15:15, tail to ~17:00) + 5½R @10:37 done + 9T @22:31; post-47 0–12h to ~16:00. Fast since 10:35 = 11u + 6I ≈ 20u R-equiv vs 11/01 same meal ≈17½ on a resistant day. Arm I peak ~17:00–19:00, tail ~20:00–22:00 → est. ~30–70 at ~17:00–18:30 unless food. Advised BG now, real food now, glucose in pocket, one check ~16:45–17:00, no more insulin before a BG -->
 4. 18:04 140mg/dL₅<!-- opus5.5: 123 (12:45) → 1½H4R @12:47 (done ~17:00) + 6I @15:03 arm (at peak, tail to ~20:00–22:00) → 140, no low; agent's ~30–70 estimate was wrong — post-47 rebound/counter-regulation + 牛油底+豬+egg₂ protein outweighed ~20u R-equiv. Trial score: 140 at 3h after I (~1½–2I short of 85). I tail −20–40 left → est. ~100–120 by ~20:00. Post-47 12–24h ×0.75. Advised ~1R now (normal ~1½R), pre-bed checks ~21:30 + bed, bed T, sleep before midnight -->
  -`{18:06 4H<B}`<!-- opus5.5: 4H at 140 (advised ~1R) on 6I @15:03 at peak (−20–40 left, tail to ~20:00–22:00) + 9T @22:31; post-47 12–24h ×0.75. Today resistant (12:45→18:04 rose despite ~20u R-equiv), but evening H ISF ~15–20 → −60–80 → est. ~40–80 at belly H peak ~18:35–19:35. Advised ch. now, glucose in pocket, one check ~19:15–19:30 -->
-5. 23:19 58mg/dL₆<!-- opus5.5: 140 (18:04) → 4H @18:06 (done ~21:00) + 6I @15:03 (done ~21:00–22:00) → 58; no 19:15 check, no food logged since lunch. Only 9T @22:31 11/01 (~25h) on board; no bedtime T yet. 2nd low today (47 @03:58). Advised glucose ~10–12g + ch. now, recheck ~23:40, no fast insulin/I tonight; bed T only once ≥70, reduced ~7T (culprit slot −2 from 9T), glucose bedside -->[9g]
+5. 23:19 58mg/dL₆[9g]<!-- opus5.5: 140 (18:04) → 4H @18:06 (done ~21:00) + 6I @15:03 (done ~21:00–22:00) → 58; no 19:15 check, no food logged since lunch. Only 9T @22:31 11/01 (~25h) on board; no bedtime T yet. 2nd low today (47 @03:58). Advised glucose ~10–12g + ch. now, recheck ~23:40, no fast insulin/I tonight; bed T only once ≥70, reduced ~7T (culprit slot −2 from 9T), glucose bedside -->
  -`{00:13 8T>内}`<!-- opus5.5: 8T (agent picked 8T over 10T; culprit slot −1 from 9T before the 47). 9g taken at 58 (logged), no recheck after. Only 9T @22:31 11/01 (~26h) + this 8T on board, no fast/I. Ref 10/31 8T @74 → 112 wake, no low. Advised ch. before sleep, glucose bedside, morning shot on waking -->
 
 #### 20261103Tue
 1. 07:47 133mg/dL₇<!-- opus5.5: wake after 58 (23:19) + 9g + 8T @00:13 → 133; no fast insulin/I on board, 8T + 9T @22:31 11/01 (~33h, fading). Part rebound off the 58 + dawn. Post-58 0–12h, but morning shot exempt → low end of band 120–150 → advised 4H; morning ISF ~10–12 → −40–48, dawn + coffee +10–30 → est. ~90–110 at H peak ~08:20–09:20. Eat with it, one check before the lunch R -->
  -`{07:50 5⁻H>B}`<!-- opus5.5: 5⁻H at 133 (advised 4H; band 120–150 → 4–5H, morning exempt from post-58 reduction). Morning ISF ~10–12 → −50–58, dawn + coffee +10–30, rebound off 58 fading → est. ~70–95 at belly H peak ~08:20–09:20. Advised eat with it (protein/fat), glucose in pocket, one check ~09:00 --><!-- opus5.5: user: woke ~06:00 to pee, back to sleep until ~07:40 — suspects that, not rebound, drove the 133. Plausible: 9g at 58 → est. ~90–100, so +30–40 by morning; a ~06:00 wake starts the cortisol/adrenaline surge and dawn rise early, and only T is on board to cover it. If the rise holds up, the 5⁻H fits better than 4H → est. ~80–100 at peak -->
-2. 13:36 76mg/dL₈<!-- opus5.5: 133 (07:47) → 5⁻H @07:50 belly (done ~11:00) → 76; no 09:00 check, no food logged since. Only 8T @00:13 (~13h) on board, no fast/I → likely flat now. Morning: −57 net from 5⁻H ≈ ISF ~11–12 with dawn/06:00 rise covered. Post-58 12–24h ×0.9 (47 @03:58 11/02 now ~34h). Lunch: ref 11/01 5⁺R @116 with 牛油底+豬+ch. → at 76 ~2–3R less, ×0.9 → advised ~2–2½R once eating has started (not before), after-meal I only from a BG ~2½–3h later --><!-- opus5.5: user: violent thinking in the morning (time/trigger not given), ok now. Morning BG rose ~90–100 → 133 by 07:47 with no fast insulin (06:00 wake), then fell on 5⁻H → fits the rising-BG ≥100 observation if it was around waking --> ![滷三層+ch.](./image/IMG_20261103_150200.jpg)
- -`{15:01 5R<A}`<!-- opus5.5: 5R at 76 (BG 1h25m old; advised ~2–2½R after eating starts); meal 滷三層+ch. (photo 15:02; braised pork belly: mostly fat, some sugar/soy in the braise, less protein than 豬肉片). Only 8T @00:13 on board; post-58 12–24h ×0.9. Ref 牛油底+egg₄ 6R @107 → 83 (10/23): same-size meal from 76 → est. ~45–65 at arm R peak ~16:30–17:30, tail to ~19:00–20:00; fatty belly gives a slower, smaller rise than lean pork → could go lower. Advised eat all of it plus a little extra (ch./ml.), glucose in pocket, one check ~16:30, no after-meal I unless that check is well above target and rising -->[ml.]
- -`{17:18 3½R1½I>A}`<!-- opus5.5: 3½R1½I arm, no BG since 13:36 76 (16:30 check not logged); on 5R @15:01 at peak (~16:30–17:30, tail to ~19:00–20:00) + 8T @00:13; post-58 12–24h. Meal 滷三層+ch. + ml. (logged after the 5R). Fast since 15:01 = 8½R + 1½I ≈ 10¾R-equiv from a 76 start. New R peak ~18:45–19:45, I ~19:15–21:15, tail to ~22:00–00:00 → est. <40 at ~19:00–20:00 unless BG was well above 76 or more food. Advised BG now, eat more now (ch./ml. + some carbs), glucose in pocket, check ~18:45 -->[ml.]
+2. 13:36 76mg/dL₈ ![滷三層+ch.](./image/IMG_20261103_150200.jpg)<!-- opus5.5: 133 (07:47) → 5⁻H @07:50 belly (done ~11:00) → 76; no 09:00 check, no food logged since. Only 8T @00:13 (~13h) on board, no fast/I → likely flat now. Morning: −57 net from 5⁻H ≈ ISF ~11–12 with dawn/06:00 rise covered. Post-58 12–24h ×0.9 (47 @03:58 11/02 now ~34h). Lunch: ref 11/01 5⁺R @116 with 牛油底+豬+ch. → at 76 ~2–3R less, ×0.9 → advised ~2–2½R once eating has started (not before), after-meal I only from a BG ~2½–3h later --><!-- opus5.5: user: violent thinking in the morning (time/trigger not given), ok now. Morning BG rose ~90–100 → 133 by 07:47 with no fast insulin (06:00 wake), then fell on 5⁻H → fits the rising-BG ≥100 observation if it was around waking -->
+ -`{15:01 5R<A}`[ml.]<!-- opus5.5: 5R at 76 (BG 1h25m old; advised ~2–2½R after eating starts); meal 滷三層+ch. (photo 15:02; braised pork belly: mostly fat, some sugar/soy in the braise, less protein than 豬肉片). Only 8T @00:13 on board; post-58 12–24h ×0.9. Ref 牛油底+egg₄ 6R @107 → 83 (10/23): same-size meal from 76 → est. ~45–65 at arm R peak ~16:30–17:30, tail to ~19:00–20:00; fatty belly gives a slower, smaller rise than lean pork → could go lower. Advised eat all of it plus a little extra (ch./ml.), glucose in pocket, one check ~16:30, no after-meal I unless that check is well above target and rising -->
+ -`{17:18 3½R1½I>A}`[ml.]<!-- opus5.5: 3½R1½I arm, no BG since 13:36 76 (16:30 check not logged); on 5R @15:01 at peak (~16:30–17:30, tail to ~19:00–20:00) + 8T @00:13; post-58 12–24h. Meal 滷三層+ch. + ml. (logged after the 5R). Fast since 15:01 = 8½R + 1½I ≈ 10¾R-equiv from a 76 start. New R peak ~18:45–19:45, I ~19:15–21:15, tail to ~22:00–00:00 → est. <40 at ~19:00–20:00 unless BG was well above 76 or more food. Advised BG now, eat more now (ch./ml. + some carbs), glucose in pocket, check ~18:45 -->
 3. 19:17 106mg/dL₉<!-- opus5.5: 76 (13:36) → 5R @15:01 (done ~19:00) + 3½R1½I @17:18 arm (R at peak ~18:45–19:45, I rising to ~19:15–21:15, tail to ~22:00–00:00) + 滷三層+ch. + ml.×2 → 106; meal held up more than estimated, no low. Left: 3½R −20–35 + 1½I −25–40 → est. ~40–65 at ~20:30–21:00 unless more food. Post-58 12–24h. Advised ch./ml. now, no more insulin, check ~20:45, bed T only (8T), no I/R at bed, glucose bedside -->
  -`{19:23 4I<B}`<!-- opus5.5: 4I belly at 106 (6 min old; advised no more insulin) on 3½R1½I @17:18 (R at peak, I rising) + 8T @00:13; post-58 12–24h. Left now ≈ 3½R −20–35 + 1½I −25–40 + 4I −60–90 → −105–165 from 106. Belly I peak ~21:30–23:30, tail to ~00:00–02:00 → est. <40 at ~21:00–23:00 unless a real meal now. Past: 10/01 9I+8I blind → 40; 10/11 8I @58 → 32. Advised eat a real meal now (protein + ~10–15g carbs), glucose bedside, checks ~20:45 + ~22:00, bed T reduced, alarm offered -->
 4. 21:18 116mg/dL₀<!-- opus5.5: 106 (19:17) → 116, rising ~+5/h despite 3½R @17:18 peak and 1½I peak; no food logged after 4I @19:23. Agent's <40 estimate wrong so far — 滷三層 fat + ml.×2 kept absorbing (slow fat-delayed rise ~+55–85 over 2h) on a resistant day; user's call held. Left: 3½R tail −5–15, 1½I −15–25, 4I belly at peak ~21:30–23:30 −60–90 (less on today's resistance), meal rise slowing → est. ~70–100 at ~23:00–00:00. Pre-bed check 1 of 2. Advised no more insulin, bed check ~22:45–23:00, bed T ~7T, glucose bedside -->
  -`{21:58 10T<T}`<!-- opus5.5: 10T (advised ~7T) at 116 (40 min old, rising slowly) on 4I @19:23 belly at peak (tail to ~00:00–02:00) + 8T @00:13 (~22h, overlap). Ref: 10/30 10T + big stack → 51 wake; 11/01 9T @73 → 47; 10/31 8T @74 → 112 wake. +2T ≈ extra −20–30 overnight → est. ~60–90 by morning. Advised bed check ~22:45–23:00 still, ch. before sleep, glucose bedside; if waking ~06:00 to pee → check then (small R only if high, per this morning's 133) --><!-- opus5.5: user (~22:00): "my situation is really bad today"; attributes it to going back to sleep ~06:00–07:40 with no insulin (only T on board) → woke 133 + morning violent thinking. Matches the waking-unspirited / insulin-gap pattern (10/16). Plan: on a ~06:00 wake, check + small R before going back to sleep -->
- -`{23:02 3H>B}`[ml.+cf.+fat]<!-- opus5.5: 3H belly, no BG since 21:18 116 (bed check not logged); on 4I @19:23 (past peak, tail to ~00:00–02:00) + 10T @21:58 + 8T @00:13 tail; ml. carbs + cf. (+10–20) offset part. Evening H ISF ~15–20 → −45–60, food/cf. +30–60 → est. ~70–110 at belly H peak ~23:30–00:30 if ~110–130 now. Advised one check ~00:15 before sleeping, glucose bedside, planned check ~01:45 --><!--  felt hypo-->[ml.]
+ -`{23:02 3H>B}`[ml.+cf.+fat]<!--  felt hypo-->[ml.]<!-- opus5.5: 3H belly, no BG since 21:18 116 (bed check not logged); on 4I @19:23 (past peak, tail to ~00:00–02:00) + 10T @21:58 + 8T @00:13 tail; ml. carbs + cf. (+10–20) offset part. Evening H ISF ~15–20 → −45–60, food/cf. +30–60 → est. ~70–110 at belly H peak ~23:30–00:30 if ~110–130 now. Advised one check ~00:15 before sleeping, glucose bedside, planned check ~01:45 -->
 5. 04:04 149mg/dL₀<!-- opus5.5: after 3H @23:02 + ml.+cf.+fat → "felt hypo" (no BG) → ml. → 149 at 04:04. 3H and 4I @19:23 done; only 10T @21:58 (+8T tail) on board, no fast insulin → part rebound + ml. + dawn starting; user's predicted night hyper came true. Felt-hypo unconfirmed → treat as post-hypo ×0.75; 10T on board, 10/30 10T → 51 wake. Normal ~3–4R → advised ~2½R now (R gentler than H while asleep; peak ~05:30–06:30, covers dawn to ~08:00–09:00), glucose bedside, wake check, morning shot low end of band -->
  -`{04:06 2H2⁻R<A}`<!-- opus5.5: ~4u fast at 149 (advised ~2½R) on 10T @21:58 only; felt-hypo ~midnight unconfirmed. Night/dawn ISF ~15–20 (resistant today) → −60–80, dawn +10–20 → est. ~80–110 at arm H peak ~04:40–05:40 / R ~05:40–06:40, tail to ~09:00. Advised sleep, glucose bedside, check on waking, morning shot low end of band -->
 
 #### 20261104Wed
 1. 09:43 166mg/dL₉<!-- opus5.5: wake 166 after 149 (04:04) → 2H2⁻R @04:06 (done ~09:00) → still rose; only 10T @21:58 on board. Dawn + late sleep resistance + ml. at the ~midnight felt-hypo (unconfirmed). Morning shot exempt from the post-hypo cut; band 150–180 → 6–7H, low end given 10T + recent lows → advised 6H; morning ISF ~10–12 → −60–72, coffee +10–30 → est. ~100–125 at H peak ~10:15–11:15. Eat with it, one check before the lunch R -->
- -`{09:46 7H>A}`<!-- opus5.5: 7H arm at 166 (advised 6H; band 150–180 → 6–7H); 10T @21:58 on board. Morning ISF ~10–12 → −70–84, coffee +10–30 → est. ~85–110 at arm H peak ~10:30–11:30, lower if no coffee/food. Eat with it, glucose in pocket, one check ~11:00 -->[ml.+鹽BC]
+ -`{09:46 7H>A}`[ml.+鹽BC]<!-- opus5.5: 7H arm at 166 (advised 6H; band 150–180 → 6–7H); 10T @21:58 on board. Morning ISF ~10–12 → −70–84, coffee +10–30 → est. ~85–110 at arm H peak ~10:30–11:30, lower if no coffee/food. Eat with it, glucose in pocket, one check ~11:00 -->
 2. 12:43 114mg/dL₈<!-- opus5.5: 166 (09:43) → 7H @09:46 arm (~3h, mostly done, tail −5–10) → 114; only −52 on 7H ≈ ISF ~7–8 → resistant morning (midnight felt-hypo rebound + late sleep). No food logged since. 10T @21:58 on board; felt-hypo ×0.75 window ended ~12:00. Lunch: ref 11/01 5⁺R @116 with 牛油底+豬+ch. → 155 later on a resistant day → advised ~5R with the meal (size to the meal), after-meal I from a BG ~2½–3h later -->
- -`{14:06 6½R<B}`<!-- opus5.5: 6½R belly (advised ~5R) at 114 (1h23m old); meal not logged yet. 7H @09:46 done; 10T @21:58 on board; resistant morning (7H → −52). Ref 10/23 6R @107 with 牛油底+egg₄ → 83 → with a full meal est. ~75–100 at belly R peak ~15:30–16:30, tail to ~18:30; lower if light meal. Advised eat a full meal now, glucose in pocket, one check ~15:45; after-meal I from a BG ~16:30–17:00 --> ![牛油底+豬+ch.](./image/IMG_20261104_140846.jpg)[ml.]<!-- opus5.5: 16:02 user reports violent thinking; no BG since 12:43 114; 6½R @14:06 at belly peak (~15:30–16:30) with 牛油底+豬+ch.+ml. → could be falling or rising → advised BG now, no more insulin until then -->
+ -`{14:06 6½R<B}` ![牛油底+豬+ch.](./image/IMG_20261104_140846.jpg)[ml.]<!-- opus5.5: 6½R belly (advised ~5R) at 114 (1h23m old); meal not logged yet. 7H @09:46 done; 10T @21:58 on board; resistant morning (7H → −52). Ref 10/23 6R @107 with 牛油底+egg₄ → 83 → with a full meal est. ~75–100 at belly R peak ~15:30–16:30, tail to ~18:30; lower if light meal. Advised eat a full meal now, glucose in pocket, one check ~15:45; after-meal I from a BG ~16:30–17:00 --><!-- opus5.5: 16:02 user reports violent thinking; no BG since 12:43 114; 6½R @14:06 at belly peak (~15:30–16:30) with 牛油底+豬+ch.+ml. → could be falling or rising → advised BG now, no more insulin until then -->
 3. 16:03 182mg/dL₇<!-- opus5.5: 114 (12:43) → 6½R @14:06 belly (at peak, tail to ~18:30, −30–40 left) + 牛油底+豬+ch.+ml. → 182, rising at R peak; violent thinking 16:02 fits the rising-BG ≥100 observation. Resistant day (7H → −52 this morning). Ref 11/01 same meal ≈17½R-equiv total → 73. Protein still converting +40–60 over the next 3–4h. Advised 2½R + 4I now (R for the current high/mental, I for late protein; trial after-meal I at ~2h, early because high + rising); afternoon ISF ~10–12 → est. ~90–120 at ~18:30–19:30, check ~18:45, glucose in pocket -->
- -`{16:07 (5+5)N>B<A}`<!-- opus5.5: 10N (5 right belly + 5 left arm) at 182 rising (advised 2½R + 4I); on 6½R @14:06 at peak (−30–40 left, tail to ~18:30) + 10T @21:58. Fast-acting ≈ 16½u since 14:06, no I for the late protein. N peak ~16:40–17:40, done ~19:30–20:00; resistant-day ISF ~10–12 → −100–120 + R tail, protein +40–60 → est. ~50–90 at ~17:00–18:00 (lower if ISF returns to ~15). After N ends, protein may push BG up again ~20:00+. Advised glucose in pocket, ch./ml. ready, one check ~17:30; evening I/R from a BG ~19:30–20:00 --><!-- opus5.5: 17:23 user reports violent thinking again; no BG since 16:03 182; 10N @16:07 at peak (~16:40–17:40) + 6½R tail → could be falling fast → advised BG now, glucose in hand -->[ml.+鹽BT]<!-- opus5.5: 17:47 violent thinking still; ml.+鹽BT taken, no BG; 10N at end of peak → advised BG now -->
-4. 18:12 37mg/dL₆<!-- opus5.5: 182 (16:03) → 10N @16:07 (peak ~16:40–17:40, tail to ~19:30–20:00) + 6½R @14:06 tail → 37 despite ml.+鹽BT; violent thinking 17:23 + 17:47 = falling-BG/neuroglycopenia. ~16½u fast on a meal ≈ 2× the 2½R+4I advised; ISF returned to ~15+ after the morning resistance. Advised glucose 15–20g now + ch./ml., recheck ~18:30, repeat 10–15g if <70; no insulin until ≥80; <40 → ×0.5 doses to ~06:00, ×0.6 to ~18:00 11/05; bedtime T reduced, glucose bedside -->[10.2g+ml.+鹽BT]
- -`{19:00 8I>A}`<!-- opus5.5: 8I arm, no BG since 18:12 37 (+10.2g+ml.+鹽BT; 18:30 recheck not logged); 48 min after a <40 low → ×0.5 window (normal-day after-meal I ~5–6I → ~3I). On 10N @16:07 tail (to ~19:30–20:00) + 10T @21:58 11/03. Arm I peak ~21:00–23:00, tail to ~00:00–02:00 → high risk of a second low around ~21:00–23:00, possibly in sleep (10/11 8I @58 → 32). User: "I know now" (aware of the low). Advised BG now, real meal now (protein + ~15g carbs), checks ~20:30 + ~22:00, glucose bedside, alarm, bedtime T small (~6T) or skip -->[ml.+BT]
+ -`{16:07 (5+5)N>B<A}`[ml.+鹽BT]<!-- opus5.5: 10N (5 right belly + 5 left arm) at 182 rising (advised 2½R + 4I); on 6½R @14:06 at peak (−30–40 left, tail to ~18:30) + 10T @21:58. Fast-acting ≈ 16½u since 14:06, no I for the late protein. N peak ~16:40–17:40, done ~19:30–20:00; resistant-day ISF ~10–12 → −100–120 + R tail, protein +40–60 → est. ~50–90 at ~17:00–18:00 (lower if ISF returns to ~15). After N ends, protein may push BG up again ~20:00+. Advised glucose in pocket, ch./ml. ready, one check ~17:30; evening I/R from a BG ~19:30–20:00 --><!-- opus5.5: 17:23 user reports violent thinking again; no BG since 16:03 182; 10N @16:07 at peak (~16:40–17:40) + 6½R tail → could be falling fast → advised BG now, glucose in hand --><!-- opus5.5: 17:47 violent thinking still; ml.+鹽BT taken, no BG; 10N at end of peak → advised BG now -->
+4. 18:12 37mg/dL₆[10.2g+ml.+鹽BT]<!-- opus5.5: 182 (16:03) → 10N @16:07 (peak ~16:40–17:40, tail to ~19:30–20:00) + 6½R @14:06 tail → 37 despite ml.+鹽BT; violent thinking 17:23 + 17:47 = falling-BG/neuroglycopenia. ~16½u fast on a meal ≈ 2× the 2½R+4I advised; ISF returned to ~15+ after the morning resistance. Advised glucose 15–20g now + ch./ml., recheck ~18:30, repeat 10–15g if <70; no insulin until ≥80; <40 → ×0.5 doses to ~06:00, ×0.6 to ~18:00 11/05; bedtime T reduced, glucose bedside -->
+ -`{19:00 8I>A}`[ml.+BT]<!-- opus5.5: 8I arm, no BG since 18:12 37 (+10.2g+ml.+鹽BT; 18:30 recheck not logged); 48 min after a <40 low → ×0.5 window (normal-day after-meal I ~5–6I → ~3I). On 10N @16:07 tail (to ~19:30–20:00) + 10T @21:58 11/03. Arm I peak ~21:00–23:00, tail to ~00:00–02:00 → high risk of a second low around ~21:00–23:00, possibly in sleep (10/11 8I @58 → 32). User: "I know now" (aware of the low). Advised BG now, real meal now (protein + ~15g carbs), checks ~20:30 + ~22:00, glucose bedside, alarm, bedtime T small (~6T) or skip -->
 5. 22:33 148mg/dL₅<!-- opus5.5: 37 (18:12) + 10.2g+ml.+鹽BT → ml.+BT → 148; 8I @19:00 arm at peak (~21:00–23:00, −40–70 left, tail to ~00:00–02:00); 10N done. Rebound off the 37 (counter-regulation, resistance 8–12h) + ml.×2. 10T @21:58 11/03 ~24½h → T due. Post-<40 0–12h ×0.5. Est. ~80–110 by ~01:00–02:00 without more fast insulin. Advised no R/I, T ~6–7T (normal 8–10T, reduced post-37 and on the I tail), ch. if hungry, glucose bedside, one planned check ~01:30 -->
  -`{22:36 4⁻N<B}`<!-- opus5.5: 4⁻N belly at 148 (advised no R/I) on 8I @19:00 arm at peak (−40–70 left, tail to ~00:00–02:00); 4h after 37, ×0.5 window; bedtime T not yet. N peak ~23:05–00:05, done ~02:00; evening ISF ~15 → −50–60; rebound fading → est. ~30–60 at ~23:30–01:00 unless food. Advised ch./ml. now, a check ~23:45 before sleeping, glucose bedside, alarm ~00:30, T small (~6T) --><!-- opus5.5: 23:19 user: fu. now; N @22:36 at peak + 8I tail; no BG since 22:33 148 → advised BG now -->
 6. 02:10 77mg/dL₄<!-- opus5.5: 148 (22:33) → 4⁻N @22:36 belly (3½h, nearly done, −5–15 left) + 8I @19:00 arm (7h, done) → 77; no 23:45 check. Bedtime T not logged (10T @21:58 11/03 ~28h, fading). 8h after 37 → ×0.5 window. Est. ~65–80 by ~03:00 if untreated. Advised ch./ml. now (+ ~6g glucose if hungry/shaky), no fast insulin; T ~6T if not taken (basal gap), glucose bedside, check on waking -->
@@ -3263,12 +3262,12 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
 
 #### 20261105Thu
 1. 06:54 84mg/dL₃<!-- opus5.5: 77 (02:10) → 6T + 2I>T @02:30 (buttock I near end of peak, −10–20 left, ends ~07:00–08:30) → 84; no low overnight. 12¾h after 37 → ×0.6 window, but morning shot exempt (low end: I tail active). Dawn +10–20 vs I tail −10–20 → ~flat. Band 70–100 → 1–2H → advised 1R (or 1H if staying up) + ch./ml., glucose bedside; if going back to sleep, the small R covers the insulin gap after the I ends --><!-- opus5.5: user: no ch./ml. before sleep — 77 → 84 on 6T+2I unfed = rebound/dawn held it -->
- -`{07:55 2R<A}`<!-- opus5.5: 2R left arm at 84 (1h old; advised 1R); 2I>T @02:30 done, 6T on board; no food since before 02:10, glycogen low. Morning ISF ~10–12 → −20–24, dawn +10–20 → est. ~65–85 at arm R peak ~09:00–10:00 without food, ~80–100 with ml./ch. Advised eat now, glucose in pocket, one check ~09:15 -->〘睡->10:00〙
+ -`{07:55 2R<A}`〘睡->10:00〙<!-- opus5.5: 2R left arm at 84 (1h old; advised 1R); 2I>T @02:30 done, 6T on board; no food since before 02:10, glycogen low. Morning ISF ~10–12 → −20–24, dawn +10–20 → est. ~65–85 at arm R peak ~09:00–10:00 without food, ~80–100 with ml./ch. Advised eat now, glucose in pocket, one check ~09:15 -->
  -`{10:35 2⁻R>A}`[鹽BC]<!-- opus5.5: 12:27 user reports violent thinking; no BG since 06:54 84 (5½h); 2⁻R @10:35 arm near peak (~12:00–13:00, tail to ~15:00) after 2R @07:55, 鹽BC, no food logged; 18h after 37 (×0.6 window); direction unknown → advised BG now -->
-2. 12:29 58mg/dL₂<!-- opus5.5: 84 (06:54) → 2R @07:55 + 2⁻R @10:35 arm (near peak, −15–25 left, tail to ~15:00) + 鹽BC, no food logged → 58; violent thinking 12:27 = falling/neuroglycopenic. 18h after 37, second low in 24h; 4u R vs advised 1R, unfed. Ref 11/02 58 + 9g → ~90–100 with no fast tail; R still active here → advised 12–15g glucose now + ml./ch./real food, recheck ~12:50, no insulin until ≥70 and meal R reduced ×0.6 -->[ml.+6.9g]<!-- opus5.5: 6.9g (advised 12–15g) + ml. with R tail −15–25 still to come → est. ~65–85 by ~12:50; advised recheck ~12:50 (not logged) --> ![牛油底+豬+蝦皮+ch.](./image/IMG_20261105_163912.jpg)
+2. 12:29 58mg/dL₂[ml.+6.9g] ![牛油底+豬+蝦皮+ch.](./image/IMG_20261105_163912.jpg)<!-- opus5.5: 84 (06:54) → 2R @07:55 + 2⁻R @10:35 arm (near peak, −15–25 left, tail to ~15:00) + 鹽BC, no food logged → 58; violent thinking 12:27 = falling/neuroglycopenic. 18h after 37, second low in 24h; 4u R vs advised 1R, unfed. Ref 11/02 58 + 9g → ~90–100 with no fast tail; R still active here → advised 12–15g glucose now + ml./ch./real food, recheck ~12:50, no insulin until ≥70 and meal R reduced ×0.6 --><!-- opus5.5: 6.9g (advised 12–15g) + ml. with R tail −15–25 still to come → est. ~65–85 by ~12:50; advised recheck ~12:50 (not logged) -->
  -`{16:42 6⁺R<B}`<!-- opus5.5: 6⁺R belly with 牛油底+豬+蝦皮+ch. (photo 16:39); no BG since 12:29 58 (4h, 12:50 recheck not logged); 2⁻R @10:35 done, 6T @02:30 on board; 4h after 58, 22½h after 37 (post-hypo ×0.75 on a normal ~6–7R ≈ 5R). Same meal refs: 10/23 6R @107 → 83; 11/04 6½R @114 → 182 at 2h, then 10N → 37. Belly R peak ~18:15–19:15, tail to ~21:30. Start BG unknown → outcome uncertain; advised BG now, glucose in pocket, check ~18:30, any correction sized on R tail (PM ISF ~15), not another big stack -->
 3. 19:02 115mg/dL₁<!-- opus5.5: 58 (12:29) + ml.+6.9g → 6⁺R @16:42 belly (at peak, −30–40 left, tail to ~21:30) + 牛油底+豬+蝦皮+ch. → 115; no 182-style overshoot. 6½h after 58 (×0.75); 37 now >24h. Protein still converting +40–60 over 3–4h → est. ~115–145 by ~22:30 without I. Refs: 10/15 93 → 3I → 71; 11/03 106 → 4I on an R+I stack + fat → 116; 10/29 121 → 6I → 160. Normal ~4I ×0.75 → advised ~3I at ~19:15–19:45 (R+2½–3h per trial), est. ~85–110 at ~22:30; no R/N. Pre-bed check ~22:30, bed T only tonight (58 <24h, not a dawn-trial night) -->
- -`{19:05 3R3I>B}`<!-- opus5.5: 3R + 3I belly at 115 (advised ~3I, no R) on 6⁺R @16:42 at peak (−30–40 left, tail to ~21:30); 6½h after 58 (×0.75). Fast since 16:42 = 9⁺R + 3I. New R peak ~20:35–21:35, I ~21:05–23:05, tail to ~00:00–02:00. PM ISF ~12–15: R tail −30–40, 3R −35–45, 3I −45–70, protein +40–60 → est. ~35–65 at ~21:00–23:00 unless more food. Same-shape refs both ways: 11/04 16½u → 37; 11/03 5R + 3½R1½I + 4I → 116 (fat + ml.×2 held it). Advised eat now (ml./ch. + ~15g carbs), no more insulin, glucose in pocket, check ~20:30 + ~22:00, bed T small, glucose bedside, alarm offered -->[ml.+BT]<!-- opus5.5: 21:13 user: fu. worse at night, none in daytime; each pee only a little but huge urge. Small volume + strong urge points to bladder/urethra (infection, irritation), not high-BG osmotic urination. No BG since 19:02; now at R peak + I rising, the predicted low window → advised BG now; urine test + culture tomorrow --> ![(raisin+nuts+ml.)₂](./image/IMG_20261105_214901.jpg)
+ -`{19:05 3R3I>B}`[ml.+BT] ![(raisin+nuts+ml.)₂](./image/IMG_20261105_214901.jpg)<!-- opus5.5: 3R + 3I belly at 115 (advised ~3I, no R) on 6⁺R @16:42 at peak (−30–40 left, tail to ~21:30); 6½h after 58 (×0.75). Fast since 16:42 = 9⁺R + 3I. New R peak ~20:35–21:35, I ~21:05–23:05, tail to ~00:00–02:00. PM ISF ~12–15: R tail −30–40, 3R −35–45, 3I −45–70, protein +40–60 → est. ~35–65 at ~21:00–23:00 unless more food. Same-shape refs both ways: 11/04 16½u → 37; 11/03 5R + 3½R1½I + 4I → 116 (fat + ml.×2 held it). Advised eat now (ml./ch. + ~15g carbs), no more insulin, glucose in pocket, check ~20:30 + ~22:00, bed T small, glucose bedside, alarm offered --><!-- opus5.5: 21:13 user: fu. worse at night, none in daytime; each pee only a little but huge urge. Small volume + strong urge points to bladder/urethra (infection, irritation), not high-BG osmotic urination. No BG since 19:02; now at R peak + I rising, the predicted low window → advised BG now; urine test + culture tomorrow -->
 4. 21:56 133mg/dL¹<!-- opus5.5: 115 (19:02) → 3R3I @19:05 belly + 6⁺R @16:42 tail + (raisin+nuts+ml.)₂ (user photo 21:49) → 133, no low; agent's 35–65 estimate wrong so far, 20:30 check not logged. Label FruitMania 30g bag: carb 10g (fiber 2, sugar 3), protein 7g, fat 12g → 2 bags ≈ 16g net carb + 14g protein + 24g fat, mostly not raisin. Left: 3I at peak + R tails −50–75 (tail to ~00:00–02:00). Food ≈ +80 (Bernstein ~+5/g carb) + protein ~+30 + ml.×2, slowed by fat, peak ~00:00+ → est. ~170–210 by ~00:30 without more insulin; earlier "doubt a serious high" holds: moderate, not serious. 9½h after 58 (×0.75): full math ~7R ×0.75 ≈ 5R; yesterday's stacking → 37, so advised 3R now (est. ~130–170, worst ~95), check ~23:30 and size any correction from that, no N; bed T ~7T, no bedtime I, glucose bedside -->
  -`{22:05 1½N3R<A}`<!-- opus5.5: 3R + 1½N left arm at 133 (9 min old; advised 3R, no N) on 3I @19:05 at peak + R tails (−50–75 left) + (raisin+nuts+ml.)₂ ~+110–150, slowed by fat. N peak ~22:35–23:35, R ~23:35–00:35, tail to ~02:30 → est. ~110–150 at ~00:30, worst ~65 if food has less effect. 9½h after 58. Advised check ~23:30 still, no more fast insulin before it, bed T ~7T, no bedtime I, glucose bedside --><!-- opus5.5: user: no burning or cloudy urine; pain lessened after the starch binge. Less typical of classic UTI, doesn't rule it out in T1D. Relief after carbs could be ketones/acidic concentrated urine or keto salt-and-water loss easing, or coincidence (unverified). Advised urine test + culture + post-void ultrasound still, urine ketone strip when fu. is bad; asked where the pain is -->
 5. 23:37 179mg/dL²<!-- opus5.5: 133 (21:56) → 3R + 1½N @22:05 arm (N ending peak, R at peak ~23:35–00:35) + (raisin+nuts+ml.)₂ → 179, above the 110–150 estimate; food stronger/earlier than figured. Left: 3R −30–40, 1½N −5–15, 3I @19:05 tail −10–20; food still +30–50 → est. ~150–170 by ~01:30. 11h after 58 (×0.75): full math ~5R → ~3½R; held back for stacking (11/04 182 at R peak → 37) → advised 2½R now (est. ~115–135, worst ~85), bed T ~7T if not taken, no I, one planned check ~01:30 (10/17 01:51 194 → 5H → 120), glucose bedside -->
@@ -3282,7 +3281,7 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  -`{06:40 4N<B}`[ml.+BT]<!-- opus5.5: 4N left belly, no BG since 37 @05:55; dose time = time of user message. Chips (amount unknown) + ml.+BT; 5I @00:51 tail still active; ×0.5 window, morning shot exempt but low end of band (1–2H). N peak ~30–90 min, done ~3–3½h. Morning ISF ~10–12 → −40–50, up to −100+ if sensitised after 37; food size unknown → outcome uncertain. Advised BG now, glucose in pocket, stay up through peak, check at N peak -->
 2. 08:08 142mg/dL⁵<!-- opus5.5: 37 (05:55) → chips + ml.+BT, rebound → 142 despite 4N @06:40 belly (near end of peak, −15–25 left, done ~10:00) + 5I @00:51 tail (ending). No reading between, so rate and direction unknown. Food/rebound still +10–30 → est. ~120–150 at ~10:00. 2h after 37 (×0.5 window); 11/04 182 at R peak → stacking → 37. Advised no more insulin now, next check ~10:00 when N ends, size any correction from that --><!-- opus5.5: correction: user: the 4N @06:40 is almost gone at 08:10, so "done ~10:00, −15–25 left" was too long. Log barely tests it (N-only refs: 11/04 4⁻N belly 148 → 77 at 3½h with I tail; 11/05 4½N arm 179 → 118 at 68 min with R tail). Revised: little N left, food + rebound + dawn +10–30 → est. ~150–170 at ~10:00 with no insulin. Morning band minus ×0.5 window → advised 2R now, est. ~110–140, check ~10:00 -->
  -`{08:11 3N>B,4½I<A}`<!-- opus5.5: 3N belly + 4½I arm at 142 (advised 2R); 2¼h after 37, ×0.5 window, morning shot exempt at low end. N peak ~08:40–09:40 → −30–50; arm I peak ~10:10–12:10, ends ~12:00–15:00 → −110–200 at I ~1–1½u per 50 (less if morning resistance holds); 4N @06:40 ending; food + dawn +10–30 → est. ~100–130 at ~09:30, ~40–75 at ~11:00–12:00 unfed, ~75–110 with real food. Refs: 10/11 58 → 8I → 32; 10/15 93 → 3I → 71; 11/03 4I @106 + fat → 116 (agent's low estimate wrong that time). Advised real food by ~09:30 (fat + protein + ~15g carbs), no more insulin before the ~11:00 check, stay up or alarm, glucose in pocket -->
- -`{11:57 (6+6)N>A<大腿}`[spaghetti+豬+ch.]<!-- opus5.5: 12N arm + thigh with spaghetti+pork+cheese; no BG since 08:08 142 (3¾h; ~11:00 check not logged), start unknown, spaghetti amount unknown. 4½I @08:11 arm at/after peak (tail to ~12:00–15:00), 6h after 37 (×0.5 window to ~18:00). N peak ~12:30–13:30, done ~15:00; post-meal ISF ~12–18 → −145–215. Pasta + fat absorbs slower than N (~1–3h+), protein 3–6h → low risk ~12:30–13:30 if the carb is late or small, rise after ~15:00 when N is gone. Advised BG now, glucose in pocket, check ~13:00, no more insulin before it -->[ml.+BT]
+ -`{11:57 (6+6)N>A<大腿}`[spaghetti+豬+ch.][ml.+BT]<!-- opus5.5: 12N arm + thigh with spaghetti+pork+cheese; no BG since 08:08 142 (3¾h; ~11:00 check not logged), start unknown, spaghetti amount unknown. 4½I @08:11 arm at/after peak (tail to ~12:00–15:00), 6h after 37 (×0.5 window to ~18:00). N peak ~12:30–13:30, done ~15:00; post-meal ISF ~12–18 → −145–215. Pasta + fat absorbs slower than N (~1–3h+), protein 3–6h → low risk ~12:30–13:30 if the carb is late or small, rise after ~15:00 when N is gone. Advised BG now, glucose in pocket, check ~13:00, no more insulin before it -->
 3. 13:06 57mg/dL⁶<!-- opus5.5: 142 (08:08) → 3N + 4½I @08:11 + (6+6)N @11:57 + spaghetti+pork+ch. → 57; low window as estimated, no reading in between. 12N at peak (~1h10), −70–110 still to come to ~15:00; 4½I arm tail small. Pasta + protein still absorbing, size unknown. User expects extreme high later; plausible after ~15:00 (pasta/protein + rebound outlast N), but not yet. 7h after 37; second low today. Advised 15–20g glucose now (cal 10g ≈ +30), recheck ~13:30, no insulin until the N is done and a BG shows a rise -->
  -`{13:39 (5+5)I<B>大腿}`<!-- opus5.5: 10I belly + thigh; no BG since 57 @13:06 (33 min), glucose and 13:30 recheck not logged. 12N @11:57 past peak, tail to ~15:00; 7¾h after 37, second low today (57). I peak ~15:40–17:40, ends ~18:00–20:00; at ~1–1½I per 50 → −300+ if sensitivity holds. Against it: pasta + pork still absorbing (size unknown), glucose if taken, rebound. Ref 10/31 9I off a rebound from 51 on hotpot → 134 at 4h; 10/01 9I + 8I → 142 → 40; 10/10 9⁺I → 58; 10/12 9I → 36. Outcome depends on food left; low risk at ~15:30–17:30. Advised BG now, more food if the pasta was small, checks ~15:00 and ~16:30, no more insulin, stay up, glucose in pocket, alarm offered --><!-- opus5.5: 14:53 user: fu. starting; daytime, unlike 11/05 (none in daytime). No BG since 57 @13:06. Could be high-BG urination if the pasta has arrived, or the bladder pattern; can't tell without a reading. Advised BG now, no insulin on the symptom alone, urine ketone strip if available -->
 4. 16:12 165mg/dL⁷<!-- opus5.5: 57 (13:06) → 12N @11:57 done + spaghetti+pork+ch. (glucose not logged) + 10I @13:39 (at peak, ~15:40–17:40, ends ~18:00–20:00) → 165, +108 in 3h. No low so far; agent's −300+ was not visible by peak, food stronger than figured. No reading between, so direction unknown. Left: I −80–150; pasta/protein +30–70 → est. ~80–140 at ~18:00. 10¼h after 37; ref 11/04 182 at insulin peak → 10N → 37. Advised no insulin now, check ~17:15 for the direction, size any correction from that -->
@@ -3290,7 +3289,7 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
 5. 18:32 109mg/dL⁸<!-- opus5.5: 165 (16:12) → 5N + 6⁺I @16:16 + 10I @13:39 → 109, −56 in 2⅓h; no food logged since 11:57. 5N done; 10I tail −15–35, ending ~18:00–20:00; 6⁺I starting peak (~18:15–20:15, ends ~20:00–23:00) −70–150; pasta/protein fading +10–30 → est. ~<40–75 at ~20:00 without food, ~75–110 with ~30g carbs + fat/protein now. 12½h after 37 (×0.6 to ~06:00 11/07). Advised eat now, check ~19:30, no insulin, glucose in pocket -->
  -`{19:13 8I<B}`[鹹鴨蛋]<!-- opus5.5: 8I belly, no BG since 109 @18:32 falling −24/h (advised no insulin, food, check ~19:30); salted duck egg ≈ no carb, little protein. 6⁺I @16:16 at peak (−60–130 left), 10I tail small. New I peak ~21:15–23:15, ends ~23:00–01:30 → −130–260 at ~1–1½I per 50 (less if food intervenes). Since 11:57: 17N + 24⁺I; 13⅓h after 37, 57 @13:06. Refs: 10/11 58 → 8I → 32; 10/12 9I @106 → 36. Est. <40 by ~21:00–23:00 unless substantial food; agent underestimated food earlier today, but only an egg is logged since 11:57. Advised BG now, ~40–50g carbs + fat/protein now and more ~21:00, checks ~20:00, ~21:30, ~23:00, ~00:30, no sleep before I ends unless alarms, glucagon + someone told, no more insulin -->
  <!-- opus5.5: 20:19 user: fu. pain starts; strong urge, pees only a little. Bladder pattern (infection, irritation, or incomplete emptying), not high-BG urination by itself. Advised BG now, food, water, no insulin for the pain, urinalysis + culture + post-void ultrasound tomorrow morning, 急診 for fever/chills, flank pain, vomiting, blood, or cannot pee; asked pain location -->
-6. 21:58 52mg/dL⁹<!-- opus5.5: 109 (18:32) → 8I @19:13 belly (at peak, −100+ left, ends ~23:00–01:30) + 6⁺I @16:16 ending + 鹹鴨蛋 → 52; est. was <40 by ~21:00–23:00. 16h after 37, third low today (37, 57, 52). User going to eat; advised 25–30g glucose first (cal 10g ≈ +30), then real meal with carbs, gf told and watching, recheck ~22:15, no insulin tonight until reviewed together; glucagon + 119 if cannot swallow or unresponsive -->[9.3g+diet cola]<!-- opus5.5: reported 22:03; 9.3g ≈ +28, diet cola 0 carb; 8I at peak −100+ left → not enough, advised another 15–20g now + real meal with carbs, recheck ~22:20 -->
+6. 21:58 52mg/dL⁹[9.3g+diet cola]<!-- opus5.5: 109 (18:32) → 8I @19:13 belly (at peak, −100+ left, ends ~23:00–01:30) + 6⁺I @16:16 ending + 鹹鴨蛋 → 52; est. was <40 by ~21:00–23:00. 16h after 37, third low today (37, 57, 52). User going to eat; advised 25–30g glucose first (cal 10g ≈ +30), then real meal with carbs, gf told and watching, recheck ~22:15, no insulin tonight until reviewed together; glucagon + 119 if cannot swallow or unresponsive --><!-- opus5.5: reported 22:03; 9.3g ≈ +28, diet cola 0 carb; 8I at peak −100+ left → not enough, advised another 15–20g now + real meal with carbs, recheck ~22:20 -->
  <!-- opus5.5: 22:10 user: violent thinking; ~52 at 21:58 with 9.3g only, 8I at peak, no BG since; trigger not stated. Advised more glucose, BG now, sit and eat, 119/1925 if might act -->
  -[22:36 鹹鴨蛋]<!-- opus5.5: no BG since 52 @21:58; total glucose logged 9.3g; 8I at peak; egg ≈ 0 carb. Advised 20g glucose or regular cola/juice now, BG, gf to bring sugar and stay; glucagon + 119 if cannot swallow or drowsy -->
 7. 01:14 68mg/dL⁰<!-- opus5.5: 52 (21:58) → 9.3g + diet cola + 鹹鴨蛋₂ (user at 01:14: "9.6g is not enough", further carbs not logged) → 68; 8I @19:13 nearly done (−0–20 left), last T 8T @00:49 11/06, ~24h ago. 3h after 52, third low in 24h (37, 57, 52) → ×0.5 to ~10:00. Dawn +15–25 from ~04:00. Advised 12–15g glucose + ch₂ now, recheck ~01:40, then ~6T only once ≥70, no I/R/N tonight, glucose bedside, gf aware -->
@@ -3301,15 +3300,15 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
 
 #### 20261107Sat
 1. 07:32 64mg/dL⁹<!-- opus5.5: 88 (04:47) → 2⁺I @04:48 buttock (at peak, −15–30 left, ends ~09:00–11:00) + 9T @04:01 → 64; low end of est. ~65–95 unfed; ch. not confirmed. 9½h after 52, 5th reading <70 in 26h after 37, 57, 52, 68 → ×0.5 to ~10:00. Dawn partly offsets the I tail. Cal 10g ≈ +30 → advised 12g glucose now + ch./ml., recheck ~07:55, morning shot held until that reading, then ~1R with real food (11/05 2R unfed → 58) -->
- -`{08:06 1½R>B}`<!-- opus5.5: 1½R belly (advised ~1R after the ~07:55 recheck, with food); recheck, glucose and food not logged, so start unknown (~85–95 if 12g taken). 2⁺I @04:48 tail −10–20, 9T on board. 10h after 52, ×0.5 window. R peak ~09:30–10:30, tail to ~12:30; morning ISF ~10–12 → −15–20, up to −50–75 if sensitised after 5 lows; dawn + morning resistance offset. Est. ~65–90 at ~09:30–10:00 unfed. Advised BG now, real food, check ~09:30 -->〘睡->10:10〙 ![炸三層+ch.](./image/IMG_20261107_120718.jpg)
+ -`{08:06 1½R>B}`〘睡->10:10〙 ![炸三層+ch.](./image/IMG_20261107_120718.jpg)<!-- opus5.5: 1½R belly (advised ~1R after the ~07:55 recheck, with food); recheck, glucose and food not logged, so start unknown (~85–95 if 12g taken). 2⁺I @04:48 tail −10–20, 9T on board. 10h after 52, ×0.5 window. R peak ~09:30–10:30, tail to ~12:30; morning ISF ~10–12 → −15–20, up to −50–75 if sensitised after 5 lows; dawn + morning resistance offset. Est. ~65–90 at ~09:30–10:00 unfed. Advised BG now, real food, check ~09:30 -->
 2. 12:13 106mg/dL⁸<!-- opus5.5: 64 (07:32) → glucose/food not logged + 1½R @08:06 belly (nearly done) + 2⁺I @04:48 (done) + 9T @04:01 + 炸三層+ch. (photo 12:07; pan of pork belly, no visible carb) → 106; time = time of user message, before or after the meal not stated, direction unknown. 4¾h after 64, 14¼h after 52 → ×0.5–0.6. Same-type meal 6–6½R refs: 11/05 → 115, 10/23 → 83, 11/04 → 182 → ×0.6 ≈ 3½R. R peak ~13:45–14:45, tail to ~17:00; ISF ~12–15 → −40–50; protein/fat +40–60, slow, lasting to ~18:00 → est. ~95–125 at ~14:30. Advised ~3½R now, no I yet, check ~14:30, I sized from that reading at ~15:00 -->
- -`{12:17 2N3R<A}`<!-- opus5.5: 2N + 3R left arm at 106 (advised ~3½R, no N) with 炸三層+ch.; time = time of user message. 5h after 64, ×0.5–0.6. N peak ~12:50–13:50, done ~15:00–15:30; arm R peak ~13:45–14:45, tail to ~17:00. ISF ~12–15 → N −25–35, R −35–45; protein/fat slow, +15–30 by ~13:30, +40–60 by ~14:30, more to ~18:00 → est. ~85–110 at ~13:30, ~65–100 at ~14:30. Earlier protein-vs-N timing is the risk. Advised check moved to ~13:30, glucose nearby -->[ml.+BT]
+ -`{12:17 2N3R<A}`[ml.+BT]<!-- opus5.5: 2N + 3R left arm at 106 (advised ~3½R, no N) with 炸三層+ch.; time = time of user message. 5h after 64, ×0.5–0.6. N peak ~12:50–13:50, done ~15:00–15:30; arm R peak ~13:45–14:45, tail to ~17:00. ISF ~12–15 → N −25–35, R −35–45; protein/fat slow, +15–30 by ~13:30, +40–60 by ~14:30, more to ~18:00 → est. ~85–110 at ~13:30, ~65–100 at ~14:30. Earlier protein-vs-N timing is the risk. Advised check moved to ~13:30, glucose nearby -->
  -`{14:34 4R2I>A}`<!-- opus5.5: 4R + 2I right arm, no BG since 106 @12:13 (2⅓h; ~13:30 check not logged; advised I only from a reading ~15:00, no more R); time = time of user message. User also reports ml.+BT: not added here since [ml.+BT] already sits on the 12:17 line, same serving not confirmed. 3R @12:17 at peak (−20–30 left, tail to ~17:00), 2N nearly done. New R peak ~16:05–17:05, tail to ~19:30 → −50–60; I peak ~16:30–18:30, ends ~18:30–21:00 → −65–100. Total left −135–190. Pork protein + ml. +60–100; start unknown (est. was ~65–100). 7h after 64, ×0.5–0.6. Since 12:17: 7R, 2N, 2I. Est. ~40–80 at ~17:00–18:00 without more food; may be higher, as food has outrun estimates (11/03, 11/05, 11/06). Advised BG now, more real food, check ~16:15, glucose nearby, offered alarm -->
 3. 16:11 110mg/dL⁷<!-- opus5.5: 106 (12:13) → 2N3R @12:17 (N done, R tail −5) + 4R2I @14:34 arm + 炸三層+ch.+ml.+BT → 110; time = time of user message. 4R at peak (−35–50 left, tail to ~19:30), 2I entering peak (~16:30–18:30, −55–90 left, ends ~18:30–21:00). Food +30–60 to ~18:00. 8¾h after 64, ×0.5–0.6. No reading between, so direction unknown. Est. ~50–85 at ~18:00 without more food; food has outrun estimates recently. Advised no insulin, food now if hungry or ch./ml. anyway, check ~17:30, glucose nearby -->
  -`{17:07 6⁺R<B}`[牛+羊+egg]<!-- opus5.5: 6⁺R left belly with beef + lamb + egg (amounts not given), no BG since 110 @16:11 (~1h); time = time of user message. 4R @14:34 past peak (−25–35 left, tail to ~19:30), 2I at peak (−50–85 left, ends ~18:30–21:00). New R peak ~18:35–19:35, tail to ~22:00; ISF ~12–15 → −75–95. Total left −150–215. Meal protein +80–130 over 3–6h, mostly after R peak; pork tail +15–30. 9½h after 64, ×0.6–0.75. Ref 11/05 6⁺R @牛油底+豬 → 115 at 2⅓h, but no I on board then. Est. ~55–95 at ~19:00, rising later with protein. Advised no more insulin, no I until a reading, check ~18:45, glucose nearby; asked meal size -->
  <!-- opus5.5: 18:54 user: after eating, fu. comes back, mental state terrible. No BG since 110 @16:11; 6⁺R at peak, 2I ending peak, est. ~55–95, so a low-range BG is possible. Advised BG now, no insulin before the reading, salt water; asked about violent thinking, pain/burning, fever -->
 4. 19:00 77mg/dL⁶<!-- opus5.5: 110 (16:11) → 6⁺R @17:07 belly at peak (−50–65 left, tail to ~22:00) + 2I @14:34 ending peak (−15–30 left, ends ~18:30–21:00) + 4R tail (−5) + 牛+羊+egg → 77, −33 in 2¾h; matches est. ~55–95; with terrible mental state = likely falling. Protein +50–100 still to come, mostly after ~20:00. Without treatment est. ~55–75 at ~19:45, then rising. 11½h after 64, ×0.6–0.75. Cal 10g ≈ +30 → advised 10g glucose now, no insulin, recheck ~19:30 -->
- <!-- opus5.5: 19:03 user: violent thinking; 77 @19:00 likely falling, 6⁺R at peak; trigger not stated. Same shape as 11/04 17:23 and 11/05 12:27 (falling BG). Advised 10g glucose now if not taken, distance from people, sit, no hard movement until BG is up, 1925/119 if might act; asked trigger --> ![nut₃](./image/IMG_20261107_192439.jpg)
+ ![nut₃](./image/IMG_20261107_192439.jpg)<!-- opus5.5: 19:03 user: violent thinking; 77 @19:00 likely falling, 6⁺R at peak; trigger not stated. Same shape as 11/04 17:23 and 11/05 12:27 (falling BG). Advised 10g glucose now if not taken, distance from people, sit, no hard movement until BG is up, 1925/119 if might act; asked trigger -->
  -`{19:59 3R3I>B}`<!-- opus5.5: 3R + 3I right belly, no BG since 77 @19:00 (1h; ~19:30 recheck and glucose not logged); time = time of user message. Meadows almond+cashew label 40g bag: protein 9.4g, fat 20.6g, carb 8.4g (fiber 3.6) → nut₃ ≈ 14g net carb + 28g protein + 62g fat, slow, +70–80 over several h. Meat protein +50–100. 6⁺R @17:07 past peak (−25–35 left, tail to ~22:00), 2I ending. New R peak ~21:30–22:30, tail to ~00:30 → −35–45; I peak ~22:00–00:00, ends ~00:00–03:00 → −100–150. Total left −160–230 vs food +120–180. 12½h after 64, ×0.6–0.75. Ref 11/05 115 → 3R3I + nuts₂ → 133 → 179 at 4½h, so may run higher. Est. ~50–110 at ~22:00–23:00, start unknown. Advised BG now, check ~21:30, no more insulin before it, glucose bedside -->
  <!-- opus5.5: 21:33 user: violent thinking; no BG since 77 @19:00 (2½h), 3R at peak, 3I entering peak; second report tonight (19:03), trigger not stated. Est. ~50–110. Advised BG now, 10g glucose first if unable to check, distance from people; asked if might act, trigger; 1925/119 if so -->
 5. 21:45 83mg/dL⁵<!-- opus5.5: 77 (19:00) → glucose not logged + nut₃ + 3R3I @19:59 belly + 6⁺R @17:07 tail → 83, with violent thinking at 21:33 (tally <100 group). Left: 3R at peak −25–40 (tail to ~00:30), 3I entering peak −90–140 (peak ~22:00–00:00, ends ~00:00–03:00), R tail −5; food +50–110, slow, fat-heavy. Net −10–115 → est. ~40–75 at ~23:00–00:00 without more food; food has outrun estimates (11/05 → 179). 14¼h after 64, ×0.6–0.75. Cal 10g ≈ +30 → advised 12g glucose + ml./ch. now, salt water, no insulin, check ~22:45, offered alarm; T due later, no bedtime I -->
@@ -3318,31 +3317,31 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
 
 #### 20261108Sun
 1. 01:44 116mg/dL⁴<!-- opus5.5: "new day" from user; time = time of user message, 3⅓h after 8T + 2½I @22:22 and earlier than usual wake, so sleep status not stated. 83 (21:45) → food/glucose not logged + 3R3I @19:59 + 2½I>T @22:22 → 116; well above agent est. <40–65 at ~00:00–02:00, so food on board likely; direction unknown. Left: 2½I just past mid-peak −35–60 (ends ~03:00–05:00), 3I @19:59 −0–15, 3R done; 8T flat. 18¼h after 64, ×0.6–0.75. Morning bands (2–3H) are for a real morning: at 01:44 ISF is not morning ISF (~10–12), H 2u ≈ −80–130. Est. ~65–95 at ~03:30 if no food tail, higher if there is; dawn +15–25 from ~04:00. Advised no insulin now, ch. if sleeping, check ~03:30, glucose bedside; asked awake or sleeping, what was eaten, mental state, 03:30 alarm -->
- -`{01:46 ½H2R>A}`<!-- opus5.5: ½H + 2R right arm at 116 (advised no insulin now); time = time of user message. H peak ~02:15–03:15, done ~04:00; R peak ~03:15–04:15, tail to ~06:15. Left: ½H −8–20, 2R −25–85, 2½I @22:22 −35–60 (ends ~03:00–05:00), 3I @19:59 −0–15; total −70–180, wide because food after 21:45 is unknown (post-meal vs fasted ISF). Dawn +15–25 from ~04:00. 18¼h after 64, ×0.6–0.75. Est. ~40–85 at ~03:15–04:15 without more food; food may hold it higher (116 already beat est. <40–65). Advised ch./real food now, check ~03:15, glucose bedside, no more insulin before that reading; asked what was eaten, mental state, 03:15 alarm -->〘睡〙<!-- opus5.5: user sleeping; food, mental state and alarm not answered, no alarm set -->
+ -`{01:46 ½H2R>A}`〘睡〙<!-- opus5.5: ½H + 2R right arm at 116 (advised no insulin now); time = time of user message. H peak ~02:15–03:15, done ~04:00; R peak ~03:15–04:15, tail to ~06:15. Left: ½H −8–20, 2R −25–85, 2½I @22:22 −35–60 (ends ~03:00–05:00), 3I @19:59 −0–15; total −70–180, wide because food after 21:45 is unknown (post-meal vs fasted ISF). Dawn +15–25 from ~04:00. 18¼h after 64, ×0.6–0.75. Est. ~40–85 at ~03:15–04:15 without more food; food may hold it higher (116 already beat est. <40–65). Advised ch./real food now, check ~03:15, glucose bedside, no more insulin before that reading; asked what was eaten, mental state, 03:15 alarm --><!-- opus5.5: user sleeping; food, mental state and alarm not answered, no alarm set -->
  <!-- opus5.5: 01:48 user: violent thinking still present, at 116 @01:44 with ½H2R @01:46 just injected; third report since 19:03, trigger not stated. Asked directly if might act (toward others or self); 1925/119 if so; advised ch. before sleep, distance from people, no hard movement with insulin peaking, asked trigger and 03:15 alarm -->
  <!-- opus5.5: 01:50 user: asleep for hours, got up to urinate, fu. keeps going; so 01:44 116 was a pee wake, not the morning wake (header kept per user "new day"; offered to move under 11/07). 116 is below the ~180 level where glucose alone drives urination, so BG unlikely the cause here. Asked burning, pain location, fever, "might act"; advised urinalysis + culture + post-void ultrasound Mon 11/09, 急診 if red flags, ch. + sleep, check ~03:15 -->
  -`{03:23 2½R<B}`[ml.]<!-- opus5.5: 2½R left belly + ml., no BG since 116 @01:44 (1⅔h; ~03:15 check not logged); time = time of user message. New R peak ~04:50–05:50, tail to ~08:00 → −30–105 (post-meal vs fasted ISF). Left: ½H2R @01:46 at R peak −18–68, 2½I @22:22 ending −0–15, 3I @19:59 done; total −50–190. ml. +20–40, dawn +15–25 from ~04:00, morning resistance later. 20h after 64, ×0.6–0.75 to ~07:30. Start unknown. Est. ~40–90 at ~05:00–06:00; food has outrun estimates, may be higher. Advised BG now before sleep, ch. if not eaten, glucose bedside, no more insulin before a reading, morning shot low end on real wake; asked "might act", fu. questions -->
 2. 07:45 180mg/dL³<!-- opus5.5: wake. 116 (01:44) → ½H2R @01:46 + 2½R @03:23 + ml. + 2½I @22:22 → 180, above est. ~40–90 at ~05:00–06:00, so food after 21:45 + ml. + dawn outran the insulin again (pattern 3). 2½R tail −0–10 (ends ~08:00), no I tail; 8T @22:22 on board. 24¼h after 64, post-hypo window over; morning shot not reduced anyway. Morning band 150–180 → 6–7H; low end given night R stack and recent lows (37, 52, 64 in 72h). Advised 6H now (R 1:1), real food with it (11/05 morning R unfed → 58), check ~09:00 at H peak, no I until a reading; 180 is near the level where glucose itself adds urination -->
- -`{07:48 5N>B,5N<A}`<!-- opus5.5: 10N (5 right belly + 5 left arm) at 180 @07:45 (advised 6H; band cap 8H). Belly peak ~08:20–09:20, arm a bit later, done ~11:00–11:30. Morning ISF ~10–12 → −100–120; 2½R tail done; dawn + coffee +10–30. Est. ~60–95 at ~09:00 with real food, ~50–80 without; 11/05 morning 2R+2⁻R unfed → 58. 24h after 64. Advised real food now (not just BC/ch.), glucose nearby, check ~08:45, no I until a reading -->[ml.+鹽BT]
-3. 10:24 57mg/dL²<!-- opus5.5: 180 (07:45) → 10N @07:48 (advised 6H) → 57; time = time of user message, food since 07:48 not logged. 2⅔h after 10N: past peak, −20–35 left, ends ~11:00–11:30. New low → post-hypo resets: 57 single but 6th <70 in ~76h (37, 57, 52, 68, 64, 57) → ×0.6–0.75 to ~22:30. Cal 10g ≈ +30; need ~+55–65 to reach ~85 against tail → advised 18–20g glucose now + real food, recheck ~10:45, no insulin until ≥70 on recheck, sit, no hard movement; asked mental state, food since 07:48 -->[10g]<!-- opus5.5: 10g taken (advised 18–20g); 10N tail −20–35 → est. ~65–80 at ~10:45; advised 8–10g more + real food -->
+ -`{07:48 5N>B,5N<A}`[ml.+鹽BT]<!-- opus5.5: 10N (5 right belly + 5 left arm) at 180 @07:45 (advised 6H; band cap 8H). Belly peak ~08:20–09:20, arm a bit later, done ~11:00–11:30. Morning ISF ~10–12 → −100–120; 2½R tail done; dawn + coffee +10–30. Est. ~60–95 at ~09:00 with real food, ~50–80 without; 11/05 morning 2R+2⁻R unfed → 58. 24h after 64. Advised real food now (not just BC/ch.), glucose nearby, check ~08:45, no I until a reading -->
+3. 10:24 57mg/dL²[10g]<!-- opus5.5: 180 (07:45) → 10N @07:48 (advised 6H) → 57; time = time of user message, food since 07:48 not logged. 2⅔h after 10N: past peak, −20–35 left, ends ~11:00–11:30. New low → post-hypo resets: 57 single but 6th <70 in ~76h (37, 57, 52, 68, 64, 57) → ×0.6–0.75 to ~22:30. Cal 10g ≈ +30; need ~+55–65 to reach ~85 against tail → advised 18–20g glucose now + real food, recheck ~10:45, no insulin until ≥70 on recheck, sit, no hard movement; asked mental state, food since 07:48 --><!-- opus5.5: 10g taken (advised 18–20g); 10N tail −20–35 → est. ~65–80 at ~10:45; advised 8–10g more + real food -->
  <!-- opus5.5: 11:44 user: fu. lessened; vegetables stopped months ago (fu. + pain); now suspects meat too → stopping meat for a test. Advised: one change at a time for ~3–5 days, log fu. (pee count, pain 0–10) daily; less protein → less late glucose, so after-meal I smaller or none; keep eggs/cheese for protein; urine test Mon 11/09 still needed -->
 4. 14:12 188mg/dL¹<!-- opus5.5: 57 (10:24) + 10g (8–10g more advised, not logged) → 188; time = time of user message; food since 10:24 not logged; 10N @07:48 done ~11:30, so ~2½h without fast insulin, only 8T @22:22 (~16h). Rebound + food + insulin gap; direction unknown, likely rising. 3¾h after 57 → ×0.75 (6th <70 in ~80h, ×0.6–0.75 to ~22:30). Normal ~3½R (ISF ~25–35 with gap resistance, target ~85) × 0.75 → advised 2½–3R, check ~16:00 at R peak, no I until a reading; asked food since 10:24, mental state -->
  -`{14:14 7N<A}`<!-- opus5.5: 7N left arm at 188 @14:12 (advised 2½–3R, ×0.75 post-hypo); time = time of user message. Arm N peak ~14:50–15:50, done ~17:00 (user: N shorter). ISF ~15–35 (post-meal vs gap) → −105–245; rise from rebound/food unknown. 4h after 57. Ref today 10N @180 → 57. Est. ~40–90 at ~15:30 without food; food since 10:24 unknown, may hold higher. Advised real food now, 20g glucose ready, check ~15:15, no more insulin before it -->
  <!-- opus5.5: 14:27 user: protein fasting today; fu. still present, will watch hours later. 7N @14:14 now nears peak with no food to cover it → advised fat-only food (BC/butter) does not hold BG, so glucose is the cover: 20g in hand, check ~15:15, take glucose on any low symptom; no more insulin today without a reading; fasting-day insulin much lower, tonight likely T only, sized from the pre-bed readings; fu. without protein will help separate food from infection, urine test Mon 11/09 still -->
 5. 15:48 146mg/dL₁<!-- opus5.5: 188 (14:12) → 7N @14:14 arm, no food (protein fast) → 146, −42 in 1½h; ISF so far ~10/u, far weaker than est. (−105–245), so rebound/liver output still running. N past peak, −25–50 left, done ~17:00. 5⅓h after 57. Est. ~95–125 at ~17:00. Advised no insulin now, check ~17:30 as N ends (gap from then; fasting day needs small doses), glucose still nearby -->
  -`{15:51 5N>A}`<!-- opus5.5: 5N right arm at 146 @15:48 (advised no insulin, check ~17:30); time = time of user message. 7N @14:14 tail −20–45 (done ~17:00). New N peak ~16:30–17:30, done ~19:00. ISF ~10/u (7N so far) to ~30–40/u once rebound fades → −50–175. No food (protein fast). Since 07:48: N 22, after 57. Est. ~40–100 at ~17:00–17:30. Advised 20g glucose in hand, check ~16:45, glucose on any low feeling, no more insulin today without a reading -->
-6. 18:20 42mg/dL₂<!-- opus5.5: 146 (15:48) → 5N @15:51 + 7N tail, no food (protein fast) → 42; time = time of user message. 5N past peak at 2½h, −10–30 left (done ~19:00). Severe low; 2nd today (57 @10:24). Cal 10g ≈ +30 → advised 20g glucose now, recheck 15 min, more if <70, tell gf, sit, no insulin; post-hypo ×0.5 to ~05:00 11/09, tonight T reduced, no I -->[17.2g]<!-- opus5.5: 17.2g (advised 20g) ≈ +50–55; N tail −10–30 → est. ~60–85 at ~18:40; advised 3–5g more, recheck ~18:40 -->
+6. 18:20 42mg/dL₂[17.2g]<!-- opus5.5: 146 (15:48) → 5N @15:51 + 7N tail, no food (protein fast) → 42; time = time of user message. 5N past peak at 2½h, −10–30 left (done ~19:00). Severe low; 2nd today (57 @10:24). Cal 10g ≈ +30 → advised 20g glucose now, recheck 15 min, more if <70, tell gf, sit, no insulin; post-hypo ×0.5 to ~05:00 11/09, tonight T reduced, no I --><!-- opus5.5: 17.2g (advised 20g) ≈ +50–55; N tail −10–30 → est. ~60–85 at ~18:40; advised 3–5g more, recheck ~18:40 -->
  <!-- opus5.5: 19:50 user: felt ok at the low (42 unaware), bladder/urinary pain back now after the 17.2g glucose; location, burning, fever still not given. Unaware at 42 = HAAF sign. Advised recheck now (~18:40 due), log pain 0–10 with each BG to test glucose/BG-swing vs pain link, 急診 red flags, urine test Mon 11/09, CGM -->
  <!-- opus5.5: 21:01 user: violent thinking; no BG since 42 @18:20 + 17.2g (1½h+), N done ~19:00, no food (protein fast); 4th report since 19:03 11/07, trigger not stated. Advised BG now, glucose 10g first if unable to check, distance from people, sit, no hard movement until BG known, asked "might act" + trigger; 1925/119 -->
-7. 21:03 95mg/dL₃<!-- opus5.5: 42 (18:20) + 17.2g → 95; time = time of user message; no food (protein fast), N done ~19:00, last T 8T @22:22 11/07 (~23h, fading) → insulin gap, with violent thinking (trigger: "always persons"). 42 unaware + 52 @21:58 11/06 within 48h → ×0.5 to ~06:00 11/09. Gap cover at 90–100 = ½R. Advised ½R now, T ~5–6T at ~22:00 (usual 8T, reduced for fasting + low), no I tonight, check ~22:30 before bed, glucose bedside, tell gf; distance from people, 身心科/CBT offered -->[BC(little cf.)]<!-- opus5.5: BC fat ≈ 0 BG; little caffeine may add +5–20 and lighten sleep (pattern 7, late coffee → night highs); does not cover a low -->
- -`{21:37 2N<B}`<!-- opus5.5: 2N left belly at 95 (advised ½R); time = time of user message. 3h after unaware 42, fasting, no food, ×0.5 window. Belly N peak ~21:40–22:40, done ~23:30–00:00. ISF: fasted 40–45, HAAF 55–65, today in rebound ~10–20 → −30–120; coffee +5–20. Est. ~<40–80 at ~22:00–22:45. Advised 10–15g glucose now ahead of the peak, check ~21:50 and ~22:30, no sleep before a reading ≥80, T reduced at ~22:00, glucose bedside, tell gf -->[豬(少量)]<!-- opus5.5: small pork, slow protein +15–40 over ~2–5h, mostly after the 2N peak; glucose still needed for the ~22:00–22:40 peak -->
+7. 21:03 95mg/dL₃[BC(little cf.)]<!-- opus5.5: 42 (18:20) + 17.2g → 95; time = time of user message; no food (protein fast), N done ~19:00, last T 8T @22:22 11/07 (~23h, fading) → insulin gap, with violent thinking (trigger: "always persons"). 42 unaware + 52 @21:58 11/06 within 48h → ×0.5 to ~06:00 11/09. Gap cover at 90–100 = ½R. Advised ½R now, T ~5–6T at ~22:00 (usual 8T, reduced for fasting + low), no I tonight, check ~22:30 before bed, glucose bedside, tell gf; distance from people, 身心科/CBT offered --><!-- opus5.5: BC fat ≈ 0 BG; little caffeine may add +5–20 and lighten sleep (pattern 7, late coffee → night highs); does not cover a low -->
+ -`{21:37 2N<B}`[豬(少量)]<!-- opus5.5: 2N left belly at 95 (advised ½R); time = time of user message. 3h after unaware 42, fasting, no food, ×0.5 window. Belly N peak ~21:40–22:40, done ~23:30–00:00. ISF: fasted 40–45, HAAF 55–65, today in rebound ~10–20 → −30–120; coffee +5–20. Est. ~<40–80 at ~22:00–22:45. Advised 10–15g glucose now ahead of the peak, check ~21:50 and ~22:30, no sleep before a reading ≥80, T reduced at ~22:00, glucose bedside, tell gf --><!-- opus5.5: small pork, slow protein +15–40 over ~2–5h, mostly after the 2N peak; glucose still needed for the ~22:00–22:40 peak -->
 8. 23:52 97mg/dL₄<!-- opus5.5: 95 (21:03) → 2N @21:37 belly + 豬(少量) + BC, glucose 10–15g advised not logged → 97; 22:00/22:30 checks not logged. 2N done ~00:00. 5½h after unaware 42 → ×0.5 window to ~06:00 11/09. Last T 8T @22:22 11/07 (25½h). -->
  -`{23:55 7T>B}`<!-- opus5.5: 7T belly (advised 5–6T for fasting + low); T flat, no peak -->
  -`{23:56 2I<T}`<!-- opus5.5: 2I left buttock at 97 (advised no I tonight); not a dawn-trial night (post-hypo <24h). Buttock I peak ~02:00–04:00, ends ~05:00–07:00 → −50–100. Pork tail +10–30, dawn +15–25 from ~04:00. Closest ref 11/04 77 → 6T + 2I>T @02:30, 8h after 37, unfed → 84; 11/05 118 → 8T + 5I → 37. Est. ~50–90 at ~03:00–05:00; unaware of lows (42 felt ok). Advised ch. before sleep, glucose bedside, check ~03:00 (alarm offered), tell gf -->
 
 #### 20261109Mon
 1. 03:20 122mg/dL₅<!-- opus5.5: 97 (23:52) → 7T + 2I<T @23:56 + 豬(少量) tail → 122, +25 in 3½h with I at peak, so food tail + early dawn outran the I (pattern 5). Left: 2I past mid-peak −20–50 (ends ~05:00–07:00), T flat; dawn +15–30 from ~04:00, pork tail +0–10. 9h after unaware 42 → ×0.5 to ~06:20. Est. ~105–140 at ~06:30 without insulin. Normal ~1R (night ISF ~30–40, target ~85) × 0.5 → advised ½R, or none and correct on waking; no I, glucose bedside, wake check, morning band low end -->
- -`{03:23 2⁺N<A}`[鹽BC]<!-- opus5.5: 2⁺N left arm at 122 @03:20 (advised ½R or none); time = time of user message. Arm N peak ~04:00–05:00, done ~06:00. 9h after unaware 42, ×0.5 window. ISF today ~20/u after rebound (5N @146 → 42), fasted night ~30–40 → −45–90; 2I<T tail −20–50; dawn +15–30, pork tail +0–10. Est. ~40–90 at ~04:30–05:00; unaware of lows. Advised ch./ml. now, glucose bedside, check ~04:30 (alarm offered), no more insulin before wake -->
+ -`{03:23 2⁺N<A}`[cin.鹽BC]<!-- opus5.5: 2⁺N left arm at 122 @03:20 (advised ½R or none); time = time of user message. Arm N peak ~04:00–05:00, done ~06:00. 9h after unaware 42, ×0.5 window. ISF today ~20/u after rebound (5N @146 → 42), fasted night ~30–40 → −45–90; 2I<T tail −20–50; dawn +15–30, pork tail +0–10. Est. ~40–90 at ~04:30–05:00; unaware of lows. Advised ch./ml. now, glucose bedside, check ~04:30 (alarm offered), no more insulin before wake -->
  <!-- opus5.5: 03:33 user: pork eaten too late before bed; 2⁺N was to stop the 90→120 rise, which they link to violent thinking and tongue biting in sleep. Agreed the rise needed covering; noted tongue biting in sleep is a classic sign of a nocturnal seizure, and in T1D lows are the common cause, so a low from this dose is the bigger tongue-biting risk. Advised ch. now, check ~04:30, glucose bedside, CGM, 神經內科 -->
  <!-- opus5.5: 04:51 user: violent thinking; no BG since 122 @03:20, 2⁺N @03:23 arm at peak (~04:00–05:00), 2I<T tail, est. ~40–90; likely falling BG with fast insulin at peak (pattern 6). Advised BG now, 15g glucose first if unable to check, sit, distance from people, no hard movement until BG known; asked might act; 1925/119 -->
 2. 04:55 123mg/dL₆<!-- opus5.5: 122 (03:20) → 2⁺N<A @03:23 + 鹽BC (caffeine +10–30) + 2I<T tail + pork tail + dawn → 123, flat at N peak, with violent thinking (tally 100–150 group). Not low. Left: 2⁺N past peak −15–40 (done ~06:00), 2I ending −0–15; dawn +15–30, pork +0–10. Est. ~100–135 at ~06:00–06:30, rising once N fades. 10½h after unaware 42, ×0.5 to ~06:20. Advised no more insulin now (N still working), ch./salt water, distance, slow movement ok, check on waking ~06:30 → morning band low end; asked might act -->
@@ -3351,7 +3350,8 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  -`{08:10 3I<B}`[cin.鹽BC]<!-- opus5.5: 3I left belly at 108 @07:56 (advised 1R, or ½N + 1–1½I unless eating real food); no ½N; time = time of user message. Belly I peak ~2–4h → ~10:00–12:00, ends ~12:00–15:00 → −60–120 (≈4½R, post-hypo harder). Dawn/coffee +10–25 to ~09:00, then fasting. 14h after unaware 42, ×0.6. Ref 11/08 5N @146 fasting → 42. Est. ~40–80 at ~11:00 without food; ~70–110 with eggs/ch. Advised real food this morning, 20g glucose on hand, check ~10:30, no more insulin before it -->
  <!-- opus5.5: 08:11 user: no protein and no glucose (except for hypo) as much as possible today, to test whether pain and fu. lessen without protein. With 3I @08:10 sized for food and nothing eaten → low risk at ~10:00–12:00 (est. ~40–80); fat-only food does not hold BG, so glucose is the only cover. Advised checks ~10:00 and ~11:30, glucose at <75 if falling, fasting-day doses much smaller (no more I today without a reading, tonight T reduced), log pee count + pain 0–10 with each BG, urine test today still -->
 4. 12:12 186mg/dL₈<!-- opus5.5: 108 (07:56) → 3I<B @08:10 + cin.鹽BC, no protein/glucose (fu. test) → 186, +78 in 4¼h with I at peak, far above est. ~40–80. Causes: no fast insulin besides 3I, morning resistance, caffeine ×3 since 03:23, maybe infection/inflammation (fu. since 10/25 worsening); 10:00/11:30 checks not logged, so direction since unknown, likely rising. Left: 3I late peak −10–30 (ends ~12:00–15:00); 7T @23:55 fading. 18h after unaware 42 → ×0.6 to ~18:20. Normal ~4R (fasted ISF ~30 under resistance, rise ~+15/h, target ~85) × 0.6 → advised 2½R now (or 2H), check ~14:00 at R peak, no second shot before it; ketones if strips; urine test today, fever check -->
- -`{12:15 6N>B,12:16 3I<A}` ![instant coffee+ground cinnamon](./image/IMG_20261109_122938.jpg)<!-- opus5.5: 6N right belly + 3I left arm at 186 @12:12 (advised 2½R or 2H, ×0.6 post-hypo). N peak ~12:45–13:45, done ~15:00 → −90–210 (ISF 15–35, resistance today); arm I peak ~14:15–16:15, ends ~17:00–19:00 → −45–120; 3I @08:10 tail −10–30. Rise from resistance/caffeine/possible infection +30–60 to ~15:00. Fasting (fu. test), unaware of lows. Ref 11/08 7N @188 → 146, then +5N → 42 at 2½h. Est. ~40–120 at ~14:00, lowest risk ~15:00–17:00. Advised 20g glucose always on hand (incl. clinic), checks ~13:30 and ~15:00, glucose at <75 falling, no more insulin today without a reading -->
+ -`{12:15 6N>B}`<!-- opus5.5: 6N right belly + 3I left arm at 186 @12:12 (advised 2½R or 2H, ×0.6 post-hypo). N peak ~12:45–13:45, done ~15:00 → −90–210 (ISF 15–35, resistance today); arm I peak ~14:15–16:15, ends ~17:00–19:00 → −45–120; 3I @08:10 tail −10–30. Rise from resistance/caffeine/possible infection +30–60 to ~15:00. Fasting (fu. test), unaware of lows. Ref 11/08 7N @188 → 146, then +5N → 42 at 2½h. Est. ~40–120 at ~14:00, lowest risk ~15:00–17:00. Advised 20g glucose always on hand (incl. clinic), checks ~13:30 and ~15:00, glucose at <75 falling, no more insulin today without a reading -->
+ -`{12:16 3I<A}` ![instant coffee+ground cinnamon](./image/IMG_20261109_122938.jpg)
  <!-- opus5.5: 12:32 labels: Kirkland ground cinnamon 100% 肉桂粉 (Vietnam → cassia/Saigon type, high coumarin; label: 孕婦忌食, seasoning only); Kirkland instant coffee 100% 即溶咖啡粉 (Vietnam), 1.7g per 177ml. No sugar/filler in either → cin. ≈ 0 BG, not the cause of 108 → 186. Caffeine ~50–80mg per 1.7g serving; 3 servings since 03:23 more likely contributor. Advised cin. ≤ ~1 tsp/day for daily use (coumarin, liver) -->
  <!-- opus5.5: 12:47 user: violent thinking; no BG since 186 @12:12; 6N @12:15 belly at/near peak, 3I @12:16 arm building, fasting → likely falling fast. Advised BG now, 15g glucose first if unable to check, sit, distance from people, no hard movement until BG known; asked might act + trigger; 1925/119 -->
 5. 17:17 81mg/dL₉[cin.BC(cf.少)]<!-- opus5.5: 186 (12:12) → 6N>B @12:15 + 3I<A @12:16 + 3I @08:10 tail, fasting (fu. test) → 81 at 17:17, −105 in 5h; no reading since 12:12, violent thinking at 12:47 (BG then unknown), glucose/food since not logged. 6N done ~15:00; 3I arm late peak, ending ~17:00–19:00 → −10–40 left. 23h after unaware 42, ×0.6 to ~18:20. Est. ~45–75 at ~18:30 without carbs. Cal 10g ≈ +30 → advised 10g glucose now, recheck ~18:00, no insulin before it; fast-insulin gap after ~19:00, tonight T reduced (fasting), pre-bed checks; asked mental state, glucose taken since 12:47, fu./clinic -->
@@ -3376,7 +3376,7 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  <!-- opus5.5: 10:47 user: violent thinking; no BG since 127 @09:59, 2⁻N @10:03 arm. Advised BG now, sit, distance from people; asked might act + trigger; 1925/119 -->
  <!-- opus5.5: 11:53 user: violent thinking again, no BG given; 2⁻N @10:03 at peak. Advised BG now (5g glucose if unable to check), leave the room/person, 5–10 min walk only after BG known, 1925 call even without intent to act; asked might act -->
 4. 12:00 112mg/dL₆<!-- opus5.5: 127 (09:59) → 2⁻N>A @10:03 → 112, −15 in 2h, with violent thinking 10:47–11:53 (tally 100–150 group). N late, −5–15 left (done ~12:30–13:00); rebound fading, so ISF moves toward fasted ~35–45/u. Fasting (fu. test). ×0.5 to ~20:00. User plans 1N more to bring it a bit lower → −35–45 (½N −15–25) → est. ~65–85 at ~13:00–13:30. Advised ½N safer, 1N ok only with check ~13:15 and 5g glucose at hand -->
- -`{12:06 1N<B}`<!-- opus5.5: 1N left belly at 112 @12:00. Belly N peak ~12:35–13:35, done ~14:30–15:00 → −35–45 (fasted, rebound fading); 2⁻N tail −5–15. Est. ~65–85 at ~13:15. Advised check ~13:15, 5g glucose at hand -->
+ -`{12:06 1N<B}`〘睡〙<!-- opus5.5: 1N left belly at 112 @12:00. Belly N peak ~12:35–13:35, done ~14:30–15:00 → −35–45 (fasted, rebound fading); 2⁻N tail −5–15. Est. ~65–85 at ~13:15. Advised check ~13:15, 5g glucose at hand -->
 5. 14:27 73mg/dL₅[15:03 cin.鹽BC]<!-- opus5.5: 112 (12:00) → 1N<B @12:06 + 2⁻N tail → 73 at 14:27, −39 in 2⅓h, inside est. ~65–85. N done ~14:30–15:00, −0–10 left; then only 4T @21:16 (fading) → gap rise as on 11/09 (81 → 100 in 2¾h). Fasting (fu. test). ×0.5 to ~20:00. Calibration ~+5 per g. Advised 5g glucose now (→ ~85–95), check ~15:45; afternoon gap cover small (½N) only from a reading -->
  <!-- opus5.5: 14:33 user: in fasting, BG 60–70 is totally fine, no need to raise it (5g declined); no fu. now, thinks fasting is working (day 2 no protein, 11/09 also better). Agreed: keto-adapted brain uses ketones, 60–70 steady is ok; the risk is falling through it with insulin still active (38 @08:00 with R+H at peak), not 60–70 itself. N done ~15:00, so drift up from here. Advised check ~15:45–16:00, keep dosing small from readings -->
  <!-- opus5.5: 15:03 cin.鹽BC: fat ≈ 0 BG, caffeine +10–30 at 30–90 min on top of the gap drift; 3rd coffee today. Check ~15:45–16:00 -->
@@ -3415,7 +3415,7 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
  -`{22:46 1I>内}`<!-- opus5.5: 1I right inner thigh at 94 @22:37 (advised 1I). Thigh I peak ~01:00–03:00, ends ~04:00–06:00 → −30–45; H/I tails −5–25 to ~00:30; gap rise +8/h. Est. ~70–95 at ~01:00–02:00. Bed check, then T + 1I more only if ≥100; glucose bedside -->
 9. 00:02 94mg/dL⁸<!-- opus5.5: 94 (22:37) → 1I>内 @22:46 (building), H/I tails ending → 94, flat 1¼h (bed check). Left: 1I>内 peak ~01:00–03:00 −30–45, ends ~04:00–06:00; gap/dawn rise +8/h, dawn from ~04:00. Last T 7T @23:18 11/10 (~25h). Fasting. Est. ~70–90 at ~02:00, ~85–115 on waking. Advised 7T now (no extra I, <100), glucose bedside, wake check; morning band from that reading -->
  <!-- opus5.5: 00:06 user asks wake 60–90. Est. wake ~85–115 with 7T + 1I>内 @22:46. Extra ½I<内/T now → peak ~03:00–05:00 on dawn rise, −15–25 → est. wake ~65–95; 1I more → ~50–85 (too low, unaware of lows, tongue biting). More T does not help (flat). Advised ½I (undiluted, ½-unit syringe; never saline-dilute NPH) + 7T, glucose bedside, optional ~03:00 check -->
- -`{00:09 7T>内,00:09 ½I<T}`<!-- opus5.5: 7T right inner thigh + ½I left buttock at 94 @00:02 (advised 7T + ½I). ½I<T peak ~03:00–05:00, ends ~06:00 → −15–25; 1I>内 @22:46 peak ~01:00–03:00 −30–45. Dawn trial night: pre-bed 94 → 94, no fast tail, post-hypo over. Est. wake ~65–95. Glucose bedside -->
+ -`{00:09 7T>内, ½I<T}`<!-- opus5.5: 7T right inner thigh + ½I left buttock at 94 @00:02 (advised 7T + ½I). ½I<T peak ~03:00–05:00, ends ~06:00 → −15–25; 1I>内 @22:46 peak ~01:00–03:00 −30–45. Dawn trial night: pre-bed 94 → 94, no fast tail, post-hypo over. Est. wake ~65–95. Glucose bedside -->
 
 #### 20261112Thu
 1. 05:23 47mg/dL⁹[cin.BC][06:10 cin.鹽BC][07:14 鹽BC]<!-- opus5.5: 94 (00:02) → 7T>内 + ½I<T @00:09 + 1I>内 @22:46, fasting → 47 on waking, −47 in 5⅓h. Est. ~65–95 missed by ~20–45: on a fasting night 1½I total (both slow-site) + 7T was too much; empty glycogen after a fasting day. Left: ½I<T past peak −5–15 (ends ~06:00), 1I>内 ending. Dawn trial night 11/11 scored: pre-bed 94/94 → wake 47 (low). Post-hypo <24h from now (40–53 → ×0.6 to ~17:00, ×0.75 to ~05:00 11/13); culprit slot = bedtime I. Advised 8–10g glucose now (~+5/g with rebound → ~85–100), recheck ~05:50, morning H only once ≥70, low end; asked symptoms -->
@@ -3423,3 +3423,565 @@ ts; H peak ~12:15–13:15 → one check ~13:00, glucose ready -->
 2. 07:29 70mg/dL⁹<!-- opus5.5: 47 (05:23) → no glucose, 3 coffees (cin.BC, 06:10 cin.鹽BC, 07:14 鹽BC) → 70, +23 in 2h: insulin ended (½I<T ~06:00, 1I>内 done), counter-regulation rebound + dawn; with violent thinking @07:26 (post-low aftermath). On board: 7T @00:09 only. Fasting. Post-hypo 40–53 → ×0.6 to ~17:00; morning shot exempt but low end. Coffee ×3 +20–40, dawn/gap +10–20 → projected ~100–125 by ~09:00. Band 70–100 → 1–2H. Advised 1H now (est. ~75–95 at ~09:00), salt water, check ~08:45, glucose 5g at hand if <65; 鹽BC is not hypo treatment -->
  -`{07:50 1.2H<B}`<!-- opus5.5: 1.2H left belly at 70 @07:29 (advised 1H). Belly H peak ~08:20–09:20, done ~10:00 → −15–30 (post-hypo, hits harder); coffee ×3 +20–40, dawn/gap +10–20. Est. ~75–100 at ~09:00. Check ~08:45, 5g glucose if <65 -->
 3. 10:55 66mg/dL⁰
+ - 12:38 〘(W+Bike)₁〙[鹽cf.]
+4. 14:20 114mg/dL⁰
+ -`{14:23 1.0H>B}`
+ -`{14:24 1I<A}`
+5. 17:40 107mg/dL⁹[鹽]
+ -`{17:47 0.6H>A}`
+ -`{17:49 0.8I<B}`<!-- 18:25 violent thinking -->
+6. 18:34 98mg/dL⁸[19:32 冰炸豬油+鹽(有肉渣沬)][鹽BC(cf.少)] <!-- 20:40 violent thinking -->
+7. 21:18 91mg/dL⁷[22:07 鹽BC(cf.少)] <!-- 23:12 violent thinking -->
+8. 23:22 95mg/dL⁶
+ -`{23:28 5T<T}`
+ -`{23:30 0.5I>B}`<!-- 01:29 violent thinking -->
+
+#### 20261113Fri<!-- very bad and terrible day -->
+1. 07:37 145mg/dL⁵
+ -`{07:43 5H<A}`<!-- violent thinking -->[鹽BC]
+2. 09:29 101mg/dL⁴
+ -`{09:32 0.9H>A}`
+3. 11:40 59mg/dL³<!-- much better -->[cin.鹽BC]
+ -`{12:59 0.5H<B}`
+ -`{13:00 0.8I>B}`<!-- feel much better-->
+4. 16:14 66mg/dL²<!-- 17:11 violent thinking -->[17:26 鹽BC(cf.少)]<!-- 18:42 violent thinking -->[19:04 broccoli+lard][19:10 salted cashew 200g]
+5. 19:26 111mg/dL¹
+ -`{19:28 5H<A}`
+ -`{21:03 10H>A}`[泡麵(60g starch)]
+6. 21:56 190mg/dL₁
+ -`{21:58 10H<B}`[23:18 ml.]
+7. 23:43 131mg/dL₂
+ -`{23:45 3R>A}`
+ -`{23:46 7I<B}`
+ -`{23:47 10T>T}`<!-- 00:01 serious violent thinking --><!-- 00:38 violent thinking -->
+8. 02:39 170mg/dL₂
+ -`{02:41 7H>B}`
+
+#### 20261114Sat
+1. 06:37 25mg/dL₃[10g]〘睡〙
+2. 08:46 101mg/dL₄
+ -`{08:49 3H<A}`[鹽BC]
+3. 11:38 61mg/dL₅ ![尬鍋](./image/IMG_20261114_124415.jpg)
+ -`{12:48 9R>A}`
+4. 16:45 93mg/dL₆
+ -`{17:07 (7+7)H<B>B}`[泡麵(60g starch)+ml.]
+5. 18:45 84mg/dL₇
+ -`{19:06 7I<A, 4R>A}`[ml.]<!-- 20:39 violent thinking -->
+6. 21:08 92mg/dL₈
+ -`{21:22 0.7H<B}`
+7. 22:25 73mg/dL₉
+ -`{22:32 (8+8)T<内>T}`
+
+#### 20261115Sun
+1. 04:14 102mg/dL₀
+ -`{04:18 2⁻H>B}`<!-- 05:00 violent thinking -->〘睡〙
+2. 07:37 99mg/dL₀
+ -`{07:40 2H<A}`[鹽BC]
+ -`{10:22 (7½+7½)H>A<B}`[泡麵(52g starch)]
+3. 12:08 95mg/dL₉
+ -`{12:12 2½H>B, 7I<A}`[12:15 鹽BC]
+4. 14:13 74mg/dL₈[14:45 cin.鹽BC]
+5. 16:26 49mg/dL₇[16:37 7.7g]
+6. 18:13 90mg/dL₆
+ -`{18:22 0.8H>A, 3⁻I<B}`
+7. 21:47 58mg/dL₅[22:01 6.4g]
+8. 00:12 64mg/dL₄
+ -`{00:35 (8+8)T>内<T}`
+
+#### 20261116Mon
+1. 06:10 57mg/dL₃[cin.鹽BC]<!-- 08:15 violent thinking -->
+2. 08:32 102mg/dL₂
+ -`{08:35 3½H<B}`[08:50 鹽BC]
+3. 10:44 84mg/dL₁
+ -`{11:35 0.6H>B}`[cin.鹽BC]<!-- 11:36 violent thinking -->
+4. 13:25 64mg/dL¹[13:31 2.6g]
+5. 16:32 67mg/dL²<!-- 16:44 violent thinking -->[鹽]
+6. 19:01 74mg/dL³[19:49 鹽]
+7. 22:30 79mg/dL⁴
+ -`{22:38 (8+8)T<内>T}`
+
+#### 20261117Tue
+1. 04:23 75mg/dL⁵[04:31 鹽]<!-- up twice to pee -->〘睡〙
+2. 06:59 80mg/dL⁶
+ -`{07:06 0.8H<A}`[07:26 鹽BC][09:15 cin.鹽BC]
+3. 10:16 81mg/dL⁷<!-- 11:37 not hungry -->
+4. 13:10 90mg/dL⁸
+ -`{13:18 0.6H>A}`[鹽]<!-- 15:14 violent thinking --><!-- 15:34 violent thinking -->〘 (W+Bike)₁〙
+5. 16:22 92mg/dL⁹
+ -`{16:27 0.6H<B}`[16:56 鹽BC(cf.少)]<!-- 17:37 violent thinking -->
+6. 19:00 94mg/dL⁰
+ -`{19:01 0.8H>B}`[鹽BC(cf.少)][20:04 鹽]
+7. 21:00 86mg/dL⁰
+ -`{21:30 (8+8)T>内<T}`<!-- 22:42 violent thinking -->
+8. 23:02 59mg/dL⁹[23:12 6.1g]<!-- 23:16 tongue bitten found out, may be from last night --><!-- 03:11 pee --><!-- 04:57 pee -->
+
+#### 20261118Wed
+1. 05:39 29mg/dL⁸[05:42 7.8g][鹽BC₂]
+2. 08:01 52mg/dL⁷[鹽BC]<!-- 09:38 violent thinking -->[09:42 3g]
+3. 10:03 57mg/dL⁶[10:08 2.2g]<!-- 11:59 violent thinking -->
+4. 12:12 72mg/dL⁵[13:20 鹽BC]<!-- 14:39 violent thinking -->
+5. 15:13 68mg/dL⁴<!-- 15:50 tongue hurting serious, bite may be last night or two nights ago -->
+6. 18:15 87mg/dL³<!-- 18:20 violent thinking --> ![seriously tongue bitten](./image/IMG_20261118_182411.jpg)
+ -`{18:29 1⁻H<A}`<!-- 18:32 violent thinking --><!-- 20:38 violent thinking -->
+7. 21:02 53mg/dL²[21:08 3.3g]<!-- 21:23 violent thinking -->
+ -`{21:53 5½T>T}`
+
+#### 20261119Thu
+1. 01:37 49mg/dL¹[01:40 4.6g][02:42 鹽BC]<!-- 03:19 violent thinking --><!-- 03:44 violent thinking -->〘04:00 睡〙
+2. 06:32 74mg/dL₁〘睡〙
+3. 08:06 75mg/dL₂[08:29 鹽BC]<!-- 09:40 violent thinking -->
+4. 10:05 87mg/dL₃
+ -`{10:10 0.8H>A}`[10:30 鹽BC]
+5. 13:29 91mg/dL₄
+ -`{13:34 0.8H<B}`
+6. 16:02 88mg/dL₅
+ -`{16:10 0.45H>B}` ![tongue bitten](./image/IMG_20261119_164329.jpg)[17:30 鹽BC(cf.少)]<!-- 17:39 violent thinking -->
+7. 19:01 91mg/dL₆
+ -`{19:10 0.5⁺H<A}`<!-- 19:14 violent thinking --><!-- 19:27 violent thinking -->
+8. 20:52 87mg/dL₇
+ -`{20:56 4T<T}`
+
+#### 20261120Fri
+1. 03:48 79mg/dL₈[04:19 鹽BC]
+2. 06:02 96mg/dL₉
+ -`{06:05 1½H>A}`[07:27 鹽BC]<!-- 09:11 violent thinking -->
+3. 09:14 75mg/dL₀[10:27 鹽BC]<!-- 11:18 violent thinking -->
+4. 12:28 99mg/dL₀
+ -`{12:31 1.2H<B}`<!-- 12:46 violent thinking --><!-- 15:53 violent thinking -->
+5. 16:17 95mg/dL₉
+ -`{16:24 1.2H>B}`<!-- 17:20 violent thinking -->
+6. 19:52 86mg/dL₈<!-- 21:16 violent thinking -->
+7. 21:59 97mg/dL₇
+ -`{22:07 0.5H<A}`
+ -`{22:09 4H>T}`
+
+#### 20261121Sat
+1. 05:42 89mg/dL₆
+ -`{06:01 3H>A}`[06:59 牛油底+ch.+pork][07:32 BC][08:05 鹽BC]
+ -`{08:46 3N2R<B}`[meat(多)+egg+hotdog]
+2. 10:09 154mg/dL₅
+ -`{10:11 4H>B}`
+3. 12:03 112mg/dL₄
+ -`{12:05 2H<A}`
+4. 14:53 119mg/dL₃
+ -`{14:55 2N2R>A}`
+5. 17:44 82mg/dL₂
+6. 19:43 84mg/dL₁
+7. 22:50 164mg/dL¹
+ -`{22:56 5H<B}`
+ -`{22:58 4I>B}`
+ -`{23:02 10T<T}`
+
+#### 20261122Sun
+1. 04:08 37mg/dL²[04:13 3.3g]〘睡〙
+2. 07:26 40mg/dL³[雞+broth]<!-- 10:02 violent thinking -->
+3. 10:16 168mg/dL⁴
+ -`{10:20 6H<A}`[蒜+豬+broth]<!-- 11:11 violent thinking -->
+ -`{10:21 10T>T}`
+4. 12:27 167mg/dL⁵
+ -`{12:29 6H>A}`
+5. 13:47 103mg/dL⁶
+ -`{13:51 3I<B}`〘walk½〙
+6. 15:09 38mg/dL⁷[15:12 9.6g][15:23 3.7g][16:32 broth]
+7. 17:44 65mg/dL⁸<!-- 19:07 violent thinking -->
+8. 19:12 56mg/dL⁹[19:20 4g]
+9. 20:59 60mg/dL⁰<!-- 23:48 violent thinking --><!-- 23:51 can't do it any more, need to get out all of it -->
+10. 00:17 37mg/dL⁰[00:23 8.5g]
+
+#### 20261123Mon
+1. 05:14 68mg/dL⁹[07:03 鹽cf.]
+2. 07:35 70mg/dL⁸[09:40 鹽cf.][D₃*3(350IU/pill)]
+3. 10:47 99mg/dL⁷
+ -`{10:57 5T<T}`
+ -`{10:57 1½⁻H>B}`[13:14 鹽cf.]<!-- 13:14 violent thinking -->
+4. 13:23 60mg/dL⁵[13:44 4.5g][D₃*3]<!-- 15:41 violent thinking -->
+5. 15:48 65mg/dL⁴[16:16 鹽]
+6. 18:29 58mg/dL³[18:39 6g]<!-- 19:06 violent thinking -->
+7. 21:33 80mg/dL²[D₃*2]<!-- 22:11 violent thinking -->
+8. 23:07 76mg/dL¹
+
+#### 20261124Tue
+1. 05:41 102mg/dL₁
+ -`{05:45 1.2H>B}`
+ -`{05:47 3T<A}`[06:46 鹽BC][07:14 鹽BC]<!-- 06:29 uncomfortable --><!-- 06:34 violent thinking -->
+2. 07:55 101mg/dL₂[D₃*2]
+ -`{07:58 1.3H>A}`[鹽BC][09:52 D₃*2]<!-- 08:39 violent thinking --><!-- 09:58 violent thinking --><!-- 10:18 violent thinking --><!-- terrible day-->
+3. 10:39 89mg/dL₃₃[11:21 dried vegetables+鹽butter]
+ -`{12:21 (7+7)H<B>B}`[泡麵(85g starch)]
+ -`{12:33 5H<A}`
+4. 14:41 90mg/dL₄
+ -`{14:46 3½R>A}`
+ -`{14:48 8T>T}`
+ -`{15:20 (7+4)H<B>B}`[泡麵(50g starch)]
+5. 18:22 39mg/dL⁵
+ -`{19:37 (6½+6)H<B>B}`[泡麵(55g starch)]
+6. 22:47 74mg/dL₆
+ -`{23:27 (8+8)T<A<T}`
+7. 00:07 75mg/dL₇
+
+#### 20261125Wed
+1. 05:33 71mg/dL₈〘睡〙
+2. 09:30 85mg/dL₉₉
+ -`{09:46 (7+7+5½)H>A<B>B}`[泡麵(100g starch)]
+ -`{10:23 8H<A}`[泡麵(50g starch)]
+ -`{11:37 8T>T}`<!-- 12:10 violent thinking -->
+3. 12:12 154mg/dL₀
+ -`{12:16 (4+4)H>A<B}`<!-- 12:39 violent thinking --><!-- 14:12 violent thinking -->
+4. 14:12 168mg/dL₀
+ -`{14:15 (7+6)H>B<A}`
+5. 16:00 27mg/dL₉[16:06 12.2g][16:36 豬三層]
+ -`{17:43 7R>A}`[蒜+肉+湯]<!-- 19:59 violent thinking -->
+6. 20:36 47mg/dL₈[5g]
+ -`{21:38 2R1I<B}`[22:41 D₃*10]
+7. 01:03 47mg/dL₇
+ -`{01:39 (8+6½)T>T>B}`[01:46 7g]
+
+#### 20261126Thu<!--fasting day1--><!-- 天氣冷, 蒸餾酒 -->
+1. 07:23 102mg/dL₆<!-- pee₂-->
+ -`{07:24 3R<A}`[D₃*5][鹽BC]
+2. 11:03 73mg/dL₅[11:08 鹽BC]
+3. 14:08 122mg/dL₄
+ -`{14:09 4⁻H>A}`
+ -`{14:10 8T<T}`[15:27 鹽BC][D₃*7]
+4. 18:34 55mg/dL₃[18:37 鹽BT]<!-- 19:03 violent thinking -->
+5. 22:16 46mg/dL₂
+ -`{22:34 4T>T}`[22:43 6.8g]
+
+#### 20261127Fri<!--fasting day2--><!-- 天氣冷, 蒸餾酒 -->
+1. 05:20 40mg/dL₁[6.1g][07:41 4.7g]
+ -`{07:58 3⁺T<T}`[08:00 鹽BC][09:45 鹽BC][D₃*5]<!-- 10:38 instant coffee powder caused the hyper. The powder must contain starch. --><!-- 10:42 pure coffee powder, not 3-in-1. -->
+2. 10:30 154mg/dL¹
+ -`{10:32 5½H<B}`[D₃*5]<!-- 11:26 violent thinking --><!-- 11:44 violent thinking -->
+3. 12:24 103mg/dL²<!-- 12:26 violent thinking seriously -->
+4. 16:01 68mg/dL³
+5. 19:40 85mg/dL⁴[22:17 鹽BC][D₃*5]<!-- 19:46 the 17T is 8, 6 and 4, not one shot. Only the morning 4T still lasts. The others are gone. -->
+6. 00:45 104mg/dL⁵
+ -`{00:54 (5+5)T>B>T}`
+
+#### 20261128Sat
+1. 06:17 76mg/dL⁶〘睡〙
+2. 09:12 50mg/dL⁷[10:00 鹽BC]<!-- 09:18 早起狀況不好. 可能是這兩天天氣冷都喝了蒸餾酒. --><!-- 10:38 violent thinking -->
+3. 11:17 89mg/dL⁸
+ -`{11:21 1H<A}`
+ -`{11:21 3T<T}`[12:08 D₃*5][12:29 鹽BC]<!-- 13:41 violent thinking -->
+4. 19:37 50mg/dL⁹[20:35 鹽BC]
+5. 00:58 106mg/dL⁰
+6. 02:28 123mg/dL⁰
+ -`{02:36 (4+4½)T>T>A}`
+
+#### 20261129Sun
+1. 07:53 94mg/dL⁹
+ -`{08:33 1⁺H<B}`[鹽BC][鹽BC]
+2. 11:43 85mg/dL⁸
+3. 15:39 85mg/dL⁷[15:54 鹽BC][D₃*8]
+4. 18:52 83mg/dL⁶<!-- 20:23 violent thinking -->
+5. 20:37 77mg/dL⁵
+ -`{21:33 5T<T}`
+
+#### 20261130Mon
+1. 02:26 78mg/dL⁴〘睡〙
+2. 06:39 68mg/dL³[07:11 鹽BC][鹽BC]
+3. 09:15 104mg/dL²
+ -`{09:31 1⁺H>B}`
+ -`{09:31 3T>T}`
+4. 12:32 75mg/dL¹[12:58 cin.鹽BC][鹽cf.₂]〘(W+bike)₁〙<!-- 16:30 violent thinking -->
+5. 19:32 127mg/dL₁
+ -`{19:38 1⁺H<A}`[D₃*8]<!-- 22:04 violent thinking -->
+6. 00:10 56mg/dL₂<!-- 00:41 violent thinking -->
+ -`{00:50 4T<T}`
+
+#### 20261201Tue
+1. 07:12 63mg/dL₂[08:36 鹽BC]<!-- 08:52 violent thinking -->
+2. 11:14 117mg/dL₃
+ -`{11:17 5R>A}`
+ -`{11:22 6T>T}`[12:08 醬+豬三層+大雞腿]
+3. 15:00 44mg/dL₄[鹽BC][D₃*8]
+4. 17:16 75mg/dL⁵
+ -`{17:20 2½⁻R<B}`
+5. 23:52 158mg/dL₅
+ -`{23:57 2½H>B}`
+ -`{00:29 (6+6)T<A<T}`
+
+#### 20261202Wed
+1. 05:35 118mg/dL₆
+ -`{05:38 1½H>A}`〘睡〙
+ -`{08:59 5R<B}`[09:38 大雞腿][10:37 燉肉鍋]
+2. 12:34 53mg/dL₇₇
+ -`{12:39 7T>T}`[13:00 cin.鹽BC]<!-- 13:10 violent thinking -->
+ -`{13:52 4R>B}`<!-- 13:52 sleepy -->
+3. 16:39 76mg/dL₈
+ -`{17:36 2½R<A}`[鹽BC][19:03 meatsoup][19:35 ch.]
+ -`{19:38 3⁻R>A}`
+4. 21:55 94mg/dL₉₉
+ -`{22:02 2½R<B}`<!-- 22:53 violent thinking -->
+5. 00:04 47mg/dL₀
+ -`{00:11 (5+5)T<T>B}`
+
+#### 20261203Thu
+1. 09:45 104mg/dL₉<!-- 半途醒後又睡 --><!-- 狀況差 -->
+ -`{09:52 2⁺H<A}`
+ -`{09:52 6T>T}`[10:18 鹽BC]
+ -`{12:13 4R>A}`[12:16 醬+egg₈+butter]
+2. 14:42 67mg/dL₈
+3. 17:02 90mg/dL₇[D₃*12]
+ -`{17:17 2½R<B}`[18:20 魚皮]
+ -`{18:46 6I<T}`<!-- 20:10 violent thinking -->
+4. 20:33 119mg/dL₆₆
+ -`{20:34 6R>B}`![生椰拿鐵二合一₂](./image/IMG_20261203_233459.jpg)<!-- 23:41 feeling hypo -->[pumpkin seed]
+5. 23:44 25mg/dL₅[23:58 4.7g+butter+生椰拿鐵二合一][ml.+生椰拿鐵+魚皮]
+6. 04:54 225mg/dL₄
+ -`{04:57 (7+7)R<A>A}`〘睡〙
+
+#### 20261204Fri
+1. 09:33 43mg/dL₃[(生椰粉+鹽BC)₂]
+2. 12:33 212mg/dL₂
+ -`{12:35 (7+7)R<B>B}` ![壓力鍋蘿蔔燉雞肉](./image/IMG_20261204_142755.jpg)
+3. 15:51 122mg/dL¹
+ -`{15:54 6R<A}`
+ -`{15:54 7T>A}`
+4. 21:05 124mg/dL²
+ -`{21:11 3R<B}`[21:14 ps.]
+5. 23:05 77mg/dL³
+ -`{23:44 (8+8)T>T>B}`
+
+#### 20261205Sat
+1. 03:33 117mg/dL⁴
+ -`{03:33 4½R<A}`
+ -`{05:29 4H>A}`[壓力鍋蘿蔔燉雞肉,生椰粉+鹽BC]
+ -`{08:40 6R<B}`
+ -`{08:41 8T<T}`
+2. 10:35 125mg/dL⁵
+ -`{10:38 5½R>B}`[生椰粉+鹽BC]<!-- 12:38 violent thinking -->
+3. 14:44 78mg/dL⁶
+ -`{14:53 4R<A}`[生椰粉+鹽BC]
+4. 20:21 43mg/dL⁷<!-- feeling good -->
+ -`{20:36 5R>A}`[醬料青椒炒雞肉+魚皮][23:11 生椰粉+鹽BC]
+5. 23:35 161mg/dL⁸
+ -`{23:37 8R<B}`
+ -`{23:38 5I>B}`
+ -`{23:38 (8+8)T>T<A}`
+
+#### 20261206Sun
+1. 06:58 121mg/dL⁹
+ -`{07:00 4H>A}`〘睡->10:00〙
+ -`{10:27 5½R<B}`[(生椰粉+鹽BC)₂+pc.][雞+egg]
+ -`{11:46 6R>B}`
+ -`{11:47 8T<T}`[高麗菜肉片+魚皮+生椰粉+鹽BC+pc.]
+2. 15:29 130mg/dL⁰
+ -`{15:29 7R<A}`[ps.]
+3. 18:27 156mg/dL⁰
+ -`{18:28 5R>A}`
+ -`{18:28 6R<B}`[ps.][22:00 ch.]
+4. 22:42 40mg/dL⁹
+ -`{00:22 4½R>B}`[00:55 ml.+生椰粉cf.][D₃*15]
+5. 03:13 65mg/dL⁹
+ -`{04:16 (8+8+8)T>T<A>A}`
+
+#### 20261207Mon
+1. 09:26 70mg/dL⁸[生椰粉+鹽BC][D3*5]
+ -`{11:30 (6+6)R<B>B}`[11:58 壓力鍋蘿蔔燉雞肉][13:46 生椰粉+鹽BC]
+2. 15:00 101mg/dL⁷[ps.]
+ -`{15:02 4R<A}`
+ -`{15:02 7T>A}`[16:16 ch.][16:24 鹹鴨蛋+燉蘿蔔][18:45 ch.]
+3. 20:06 144mg/dL⁶[D₃*15]
+ -`{20:08 (6+7)R<B>B}`[23:43 生椰粉+鹽BC][00:37 (生椰粉+鹽BC)₂]<!-- 23:23 hypo feeling -->
+4. 02:33 137mg/dL⁵
+ -`{02:33 (4+4)R<A>A}`
+ -`{03:28 (7+7+7)T<T<A>A}`
+
+#### 20261208Tue
+1. 09:34 68mg/dL⁴[鹽BC+pc.]
+2. 12:55 137mg/dL³
+ -`{12:56 (5+5⁺)R<B>B}`<!-- 15:30 hypo -->
+ -`{17:01 8R<A}`
+ -`{17:01 8T>T}`[17:12 高壓燉高麗菜雞腿][D₃*15]
+3. 18:39 68mg/dL²[18:51 生椰粉+鹽BC]
+ -`{19:26 5R>A}`[21:05 生椰粉+鹽BC]
+ -`{22:23 5R<B}`[00:05 生椰粉+鹽BC]
+4. 02:35 88mg/dL¹
+ -`{02:59 (8+8+8)T<T>B<A}`
+ -`{02:59 2⁺R>A}`
+
+#### 20261209Wed
+1. 08:55 157mg/dL₂
+ -`{09:05 (6+6)R<B>B}`[09:30 (生椰粉+鹽BC)₂+ps.]
+2. 12:20 66mg/dL₃[生椰粉+鹽BC][12:42 ch.]
+ -`{13:45 5R<A}`
+ -`{13:45 7T>A}`[13:55 鹽BC][15:14 ch.+ps.]
+3. 17:34 54mg/dL₄[17:35 D₃*8][生椰粉+鹽BC][18:26 ch.]
+ -`{18:46 3½R<B}`
+4. 00:43 82mg/dL₅
+ -`{00:50 (8+7½+7)T>T>B<A}`
+
+#### 20261210Thu
+1. 08:14 62mg/dL₅[09:02 (生椰粉+鹽BC)₂+ch.][10:03 生椰粉+鹽BC]
+ -`{10:19 5R>A}`
+ -`{10:19 7T<T}`<!-- 12:02 violent thinking -->[14:20 D₃*10][16:14 生椰粉+鹽BC]
+2. 16:17 98mg/dL₇
+ -`{16:19 1H5R<B}`[16:22 ch.][18:58 ch.]
+3. 23:33 105mg/dL₈
+ -`{23:37 5R>B}`[23:48 生椰粉+鹽BC+ch.]<!-- 00:50 violent thinking -->
+4. 04:24 83mg/dL₉
+ -`{04:44 (7+7+7)T>T<A>A}`
+
+#### 20261211Fri
+1. 10:39 65mg/dL₀[10:47 生椰粉+鹽BC]
+ -`{11:22 (5+5)R<B>B}`[奶油高麗菜炒肉片]
+2. 17:18 117mg/dL₉
+ -`{17:20 8R<A}`
+ -`{17:20 7I>A}`[奶油高麗ch.][18:33  生椰粉+鹽BC]
+3. 23:01 54mg/dL₈[23:02 生椰粉+鹽BC]
+4. 00:37 74mg/dL₇
+ -`{00:41 (6+6+6)T<T<B>B}`
+
+#### 20261212Sat
+1. 08:12 43mg/dL₆[09:23 壓力鍋蘿蔔燉雞肉]
+ -`{10:07 5I<A}`
+2. 12:08 203mg/dL₅
+ -`{12:11 1N6R>A}`
+ -`{12:11 1H6R<B}`[12:39 BC]
+3. 16:02 35mg/dL₄<!-- no hypo feeling -->[16:16 生椰粉+鹽BC][17:21 生椰粉+BC][19:04 ch.][D₃*15]
+ -`{19:25 4R>B}`[20:29 鹹蛋₁+魚皮]
+ -`{21:45 5R<A}`[22:47 生椰粉+BC]
+4. 02:21 101mg/dL₃
+ -`{02:26 (7+7)T>T>A}`
+ -`{02:28 6I<B}`<!-- 03:14 violent thinking -->
+
+#### 20261213Sun
+1. 09:41 44mg/dL₂
+ -`{11:19 6R>B}`[11:20 醬+魚皮][12:23 生椰粉+鹽BC][D₃*8]<!-- 13:31 violent thinking -->
+2. 14:45 136mg/dL₁
+ -`{14:54 (4½+4)R<A>A}`<!-- 16:08 violent thinking --><!-- 16:19 violent thinking -->
+3. 17:01 45mg/dL¹[17:18 (生椰粉+BC)₂+ch.]
+4. 19:01 97mg/dL²
+ -`{19:03 5I<B}`<!-- 20:45 violent thinking -->[ch.]
+5. 01:55 221mg/dL³
+ -`{01:57 (6+6)R>B<A}`
+ -`{02:44 (7+7)T<T>A}`
+ -`{02:44 5I<B}`
+
+#### 20261214Mon
+1. 09:25 37mg/dL⁴[09:35 5.1g+生椰粉+BC]
+ -`{10:33 (6+6)R>B<A}`[10:48 高壓燉高麗菜雞肉]
+2. 12:37 155mg/dL⁵
+ -`{12:38 6H>A}`
+3. 15:14 77mg/dL⁶
+ -`{15:16 7T>T}`[17:06 鹽BC][20:17 ch.][20:53 魚皮]<!-- 19:28 violent thinking --><!-- 20:10 violent thinking -->
+4. 21:07 171mg/dL⁷[D₃*8]
+ -`{21:10 (5+5)R<B>B}`[23:39 ch.]<!-- 23:53 violent thinking -->
+5. 00:16 114mg/dL⁸
+ -`{00:20 (8+8)T<T<A}`
+ -`{00:21 4I>A}`
+
+#### 20261215Tue
+1. 07:13 50mg/dL⁹
+ -`{09:15 5R<B}`[09:22 鹽BC][D₃*12]
+ -`{11:31 (5+6)R>B<A}`[12:00 高壓燉高麗菜雞][12:56 BC][15:01 BC]
+2. 15:22 59mg/dL⁰
+ -`{15:26 8T>T}`
+3. 19:30 137mg/dL⁰
+ -`{19:33 7R>A}`[20:35 BC]
+4. 00:12 51mg/dL⁹
+ -`{00:18 (7+7½)T<T<B}`
+
+#### 20261216Wed
+1. 06:11 64mg/dL⁸
+ -`{09:44 4½R>B}`〘睡〙[10:39 鹽BC]
+2. 12:34 52mg/dL⁷[鹽BC][D₃*10]
+ -`{15:42 6R<A}`[15:46 (蒜頭燉魚肉奶油)₂][16:18 鹽BC]
+3. 17:48 45mg/dL⁶[17:49 ch.]<!-- 18:51 violent thinking -->
+ -`{19:03 5I>A}`[19:33 生椰粉½+鹽BC]
+4. 00:51 73mg/dL⁵
+ -`{00:57 (8+7)T>T<B}`
+
+#### 20261217Thu
+1. 08:45 34mg/dL⁴[(生椰粉)½+鹽BC][鹽BC]<!-- 12:50 violent thinking -->
+2. 12:50 112mg/dL³<!-- bad situaion -->
+ -`{12:58 (5+5)R>B<A}`[13:48 高壓燉雞]
+ -`{15:09 7I>A}`[16:11 ch.]
+3. 17:01 37mg/dL²[17:11 生椰粉+BC]<!-- bad state, eating can't be stop -->
+ -`{19:22 4⁺R<B}`
+ -`{19:22 7T<T}`[19:23 魚皮][21:46 魚干花生₁₈]
+4. 22:37 72mg/dL¹
+ -`{23:08 (8+7)T>T>B}`
+5. 00:20 102mg/dL₁
+ -`{00:22 2R<A}`
+ -`{00:22 3I>A}`<!-- 00:29 violent thinking -->
+
+#### 20261218Fri
+1. 09:07 77mg/dL₂<!--  can't get up at 7:00-->
+ -`{09:19 7T<T}`
+ -`{09:19 4⁻R<B}`[鹽BC][11:10 鹽BC]
+2. 11:46 39mg/dL₃[11:52 生椰粉+BC][12:01 3.1g]
+3. 13:35 77mg/dL₄
+4. 16:45 52mg/dL₅[17:56 little starch]
+ -`{20:33 4½R>B}`[炸雞皮][22:50 燉豬龍骨]
+5. 01:29 79mg/dL₆
+ -`{01:57 (8+7)T>T<A}`
+ -`{01:58 3I>A}`
+
+#### 20261219Sat
+1. 08:04 86mg/dL₇
+ -`{08:17 2H2R<B}`[09:14 鹽BC][10:30 燉豬龍骨][11:39 鹽BC]
+2. 12:14 52mg/dL₈
+ -`{12:37 5T<T}`
+ -`{15:45 2½⁺R>B}`[炸雞皮][18:40 魚皮]
+3. 19:44 59mg/dL₉[21:54 鹽BC(cf.少)]
+4. 22:46 115mg/dL₀<!-- opus5.5: 59 → 115 in 3h with no glucose: 18:40 fish-skin protein + 21:54 coffee + 2½R ended ~20:30; the 12:37 5T did not hold it down. -->
+ -`{22:51 2½R<A}`
+ -`{22:52 4I>A}`
+ -`{22:53 (8+8)T>T<B}`<!-- opus5.5: at 115 rising, post-hypo; plus 12:37 5T on board. Closest match 12/14: 114 → 16T + 4I → woke 50. -->
+
+#### 20261220Sun
+1. 07:42 24mg/dL₀[08:05 5.5g+鹽BC]<!-- opus5.5: night 12/19: 115 → 2½R + 4I + 16T (+12:37 5T) → 24 on waking. Same shape as 12/14 (114 → 16T + 4I → 50), deeper. -->
+ -`{08:55 3R>B}`<!-- opus5.5: morning shot after 07:42 24 + 08:05 5.5g, no recheck; 16T from 22:53 still working. R peak ~10:25–11:25. -->
+ -`{10:02 4R<A}` ![高麗菜雞肉火鍋](./image/IMG_20261220_100259.jpg)<!-- 10:16 violent thinking -->[鹽BC]<!-- opus5.5: second R, 7R total since 08:55, no BG since 07:42 24; 16T still working. -->
+2. 12:06 91mg/dL₉<!-- opus5.5: 24 → 91 with 5.5g + hotpot. 3R near its end, 4R at peak (~11:30–12:30), hotpot protein ~11:00–14:00. Violent thinking 10:16 had no BG; this 91 is 1h50m later. -->
+ -`{12:12 7T<T}`
+ -`{12:12 3⁻R>A}`[15:04 ch.][16:49 花生]<!-- 12:12 violent thinking --><!-- opus5.5: on top of 4R at peak and 16T from 22:53; post-24 ×0.5 window until ~19:42. -->
+ -`{17:09 3H3R<B}`[17:16 腰果+杏仁果]<!-- opus5.5: no BG since 12:06 91; 16T + 7T working; post-24 ×0.5 until ~19:42. -->
+ -`{18:37 5R>B}` ![高麗菜炒絞肉](./image/IMG_20261220_183850.jpg)<!-- opus5.5: on top of 17:09 3H3R + 12:12 7T + 16T; no BG since 12:06 91. -->
+3. 20:39 84mg/dL₈<!-- opus5.5: 91 (12:06) → 84 with 3⁻R, 3H3R, 5R, 7T over the day + ch./花生/腰果杏仁 + 18:37 高麗菜炒絞肉. 5R peaks ~20:00–21:00. -->
+ -`{21:17 4I<A}`<!-- opus5.5: at 84 (20:39), 2h40m after the meal; advised 2–2½I. Arm peak ~23:15–01:15. -->
+ -`{21:51 (8+7)T>T>A}`<!-- opus5.5: 15T + 21:17 4I, plus 12:12 7T and 16T from last night; no BG since 20:39 84. Advised ~10T, no more I. Compare 12/18 79 → 15T + 3I → 86; 12/19 115 → 16T + 4I + 2½R → 24. -->
+
+#### 20261221Mon
+1. 06:05 54mg/dL₇<!-- opus5.5: night 12/20: 84 → 4I + 15T (+12:12 7T) → 54. Woke with the 06:00 repeating alarm. -->
+ -`{06:26 3⁺R<B}`[3.8g+鹽BC] ![腰果+杏仁](./image/IMG_20261221_062814.jpg)<!-- opus5.5: morning shot at 54 with only 3.8g; 15T from 21:51 working. R peak ~07:56–08:56. -->
+2. 07:37 54mg/dL₆<!-- opus5.5: still 54 after 3.8g + nuts; 3⁺R peak ~07:55–08:55 on top of 15T. -->
+ -`{08:54 7T<T}`[鹽BC]<!-- 09:32 violent thinking --><!-- opus5.5: daytime T on top of 15T from 21:51; last BG 54 at 07:37. -->
+3. 12:45 91mg/dL₅<!-- opus5.5: 54 → 91 with no glucose logged (鹽BC + nuts + rebound); 3⁺R done. 7T and 15T ahead in the afternoon. -->
+ -`{12:47 2R>B}`[16:55 雞油熱湯]<!-- opus5.5: at 91, 7T + 15T building. R peak ~14:17–15:17. -->
+ -`{17:16 5½R<A}`[雞油蒜炒高麗菜]<!-- opus5.5: no BG since 12:45 91; meal is mostly fat + cabbage, little protein. R peak ~18:45–19:45. -->
+4. 18:42 35mg/dL₄ ![(生椰粉cf.)₂+fat](./image/IMG_20261221_185901.jpg)[21:17 花生(多)]<!-- opus5.5: 5½R for 雞油蒜炒高麗菜 (fat + cabbage) on 7T at power, no BG since 12:45 91 → 35, unfelt. -->
+5. 22:31 60mg/dL₃<!-- opus5.5: 35 → (生椰粉)₂ + 花生 → 60. 7T at power + 15T tail. -->
+ -`{23:11 (7+7)T>T>A}`[23:48 ch.]<!-- opus5.5: 14T at 60 (advised glucose + ch. first, then ~10T); 08:54 7T + 21:51 15T still on board; lows today 54, 35. -->
+ -`{00:40 2½⁺I<B}`<!-- opus5.5: after 22:31 60 + ch., on 14T; no BG since 60. Belly I peak ~02:40–04:40. -->
+
+#### 20261222Tue
+1. 08:24 69mg/dL₂<!-- 〘睡〙after 6am clock --><!-- opus5.5: night: 60 → ch. + 14T + 2½⁺I → 69 at 08:24, no low reading overnight (no strip 22:31→08:24). 14T still on board. -->
+ -`{08:44 2R>B}`[鹽BC][09:40 鹽BC]<!-- opus5.5: morning shot at 69, no glucose logged; 14T from 23:11 on board, post-35 day. R peak ~1½–2½h. -->
+2. 12:20 53mg/dL₁<!-- opus5.6: 69 → 53 over 4h; 2R (08:44) past peak, 14T from 23:11 working, only 鹽BC, no glucose or food logged. Advised 10g glucose. -->
+ -`{14:54 6T<T}`〘walk₂〙<!-- opus5.6: last BG 53 at 12:20, no recheck, glucose or food logged; on top of 14T from 23:11. Advised no insulin until back up and fed. -->
+3. 19:49 83mg/dL¹<!-- opus5.6: 53 (12:20) → 83; no glucose or food logged between, 〘walk₂〙 after the 6T. 2R done; 14T + 14:54 6T on board. -->
+ -`{20:28 4R<A}` ![青椒+豬+蛋+ch.](./image/IMG_20261222_202446.jpg)[21:14 鹽BC+ch.] ![炒地瓜葉](./image/IMG_20261222_222735.jpg)<!-- opus5.6: at 83 (19:49), advised ~2R; protein meal (pork, egg, cheese). R peak ~22:00–23:00, done ~00:30–01:00. 14T + 6T on board, 53 at 12:20. -->
+4. 01:59 78mg/dL²<!-- opus5.6: 83 → 78 after 4R + protein dinner, ch., 22:27 炒地瓜葉; 4R done. 6T (14:54) working, 14T (23:11) at its tail. Advised 7–8T, no I; compare 12/16 73 + 15T → 34. -->
+ -`{02:09 (7+7)T>T>A}`<!-- opus5.6: 14T at 78 (01:59), advised 7–8T; plus 14:54 6T = 20T within 12h. No I. Compare 12/16 73 + 15T → 34. -->
+
+#### 20261223Wed
+1. 09:38 38mg/dL³<!-- 〘睡〙 after 6am clock --><!-- opus5.6: night: 78 → 14T (+14:54 6T = 20T) → 38, no I/R on board; T alone. Advised 12–15g glucose first, recheck ~09:55, no insulin yet. -->
+ -`{09:57 2R<B}`[生椰粉+鹽BC][11:23 cin.+鹽BC]<!-- opus5.6: 2R at last BG 38 (09:38), no recheck or glucose logged; on 14T (02:09) + 6T. Advised 15g glucose and a BG now. R peak ~11:30–12:30. -->
+2. 12:09 62mg/dL⁴<!-- opus5.6: 38 → 62 with 生椰粉 + coffee, no glucose logged; 2R (09:57) at peak until ~12:30, on 14T + 6T. Advised 8–10g glucose + real food, recheck ~13:15, no insulin. -->
+ -`{12:30 6T<T}`<!-- opus5.6: at 62 (12:09), advised no daytime T yet; on 14T from 02:09 = 20T within ~10h, 2R tail to ~14:00–15:00. Same 14T + 6T pattern as 12/22 → 38. -->
+ -`{16:11 3½R>B}` ![炒菠菜+fat](./image/IMG_20261223_160857.jpg)[17:35 鹽BC]<!-- 17:38 feeling a little hypo; 3½R a bit too much, 2R might be enough --><!-- opus5.6: no BG since 12:09 62; spinach, 6T (12:30) + 14T on board, post-38 ×0.5 until ~21:38. Compare 12/21 5½R + 雞油高麗菜 → 35 at 1h26m. R peak ~17:40–18:40. Advised BG now, glucose + protein, check ~17:30. -->
+3. 18:46 00mg/dL⁵ [ch.+生椰粉+BC] ![海帶蛋花魚湯+fat](./image/IMG_20261223_190807.jpg)<!-- opus5.6: meter LO; 3½R (16:11) at peak + 6T (12:30) + 14T (02:09), spinach + fat only, no glucose reported. Advised 25g glucose now + 119, no insulin. -->
+4. 21:37 90mg/dL⁶<!-- opus5.6: LO (18:46, logged 00) → 90; only food logged (ch., 生椰粉, 海帶蛋花魚湯+meat), glucose not confirmed; felt hyper. 3½R done or nearly, 6T + 14T on board. Advised no insulin now, recheck pre-bed ~23:30, then ~7T if ≥80. -->
+ -`{21:44 1⁺H3R<A}`<!-- opus5.6: 4⁺u fast at 90 (21:37), advised none; LO at 18:46, 6T + 14T on board, meat from ~19:08 offsets part. Arm H peak ~0.5–1.5h, R ~1.5–2.5h, tail 4–5h. Advised 20g sugar now, tests at ~45 min and ~2h, no T yet. -->
+5. 01:54 61mg/dL⁷<!-- opus5.6: 90 → 61 at 4h10m after 1⁺H3R, meat only, sugar not confirmed; R nearly done, 6T (12:30) + 14T tail on board. User proposed 12T; advised 15g sugar, recheck in 20 min, then 6T only once ≥80, no second 6T. -->
+ -`{02:31 8T>T}`<!-- opus5.6: 8T in one shot, as agreed (user first proposed 12T); last BG 61 at 01:54, glucose/recheck not reported. With 12:30 6T = 14T within ~14h. No I/R. Trial: compare 12/22 78 + 14T → 38. 04:30 check set. -->
+
+#### 20261224Thu
+1. 06:11 34mg/dL⁸<!-- 〘睡〙->09:00 --><!-- opus5.6: night: 61 (01:54) → 8T (+12:30 6T), no I/R at bed, glucose before sleep not confirmed → 34. 1⁺H3R (21:44) tail to ~02:45. Even 8T was not followed by a high. Advised 20g glucose, recheck in 15 min, no insulin until back up. -->
+ -`{09:17 2R>A}`[生椰粉+鹽BC]<!-- 09:37 ok, still feeling a little hypo after awakening --><!-- opus5.6: 2R at last BG 34 (06:11), slept until 09:00, no recheck or glucose reported; 8T (02:31) + 6T (12/23 12:30) on board. Same shape as 12/23: 38 → 2R + 生椰粉 → 62. R peak ~10:45–11:45. 生椰粉 = 8.6g carbs/pack (label). Advised a BG now + 15g glucose if still low. -->
+2. 12:14 48mg/dL⁹[cin.+鹽BC][4.5g]<!-- opus5.6: 34 → 48 with 1 pack 生椰粉 (8.6g carbs); feels a little hypo. 2R (09:17) just past peak, tail to ~14:00, on 8T + 6T tail. 4.5g glucose after (~+14 by calibration); same shape as 12/23 (38 → 62). Advised 15g glucose now, recheck in 15 min, no insulin. -->
+ -`{12:52 5T<T}`[13:01 3g]<!-- opus5.6: last BG 48 (12:14) + 4.5g, no recheck reported; advised no daytime T, or 4T only once back above 80. With 02:31 8T = 13T within ~10h; compare 12/23 6T + 8T → 34. User chose it to prevent a drift to ~110 (mental state). Bedtime T: 3T at most, none if low. Checks: now, 16:00, pre-dinner, pre-bed. -->

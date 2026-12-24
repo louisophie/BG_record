@@ -10,7 +10,8 @@ A real-time AI analysis partner for a 40-year-old T1D (ketogenic / intermittent-
 
 1. **`session_state.md`** — the live handoff: today's status, active insulin, HAAF flag, strip budget, open alarms, handoff notes. Read this FIRST.
 2. **`README.md`** — the notation cipher (finger indices, `{dose}` syntax, food/event codes, ISF tables, insulin PK). You cannot read the log without this.
-3. **`bloodsugar.md`** — tail of the log for current-days entries (`tail -n 200`).
+3. **`findings.md`** — short verified patterns (bedtime T → wake, lows). Update it when new data changes a line.
+4. **`bloodsugar.md`** — tail of the log for current-days entries (`tail -n 200`).
 
 Do not assume protocol details from memory — READ the files. They are the source of truth.
 
@@ -62,11 +63,11 @@ Do not assume protocol details from memory — READ the files. They are the sour
   - Food and small events hang on the line they belong to. After a BG and before the next dose → on that BG line. After a dose and before the next BG → on that dose line. Same clock as the line: brackets only (`107mg/dL⁹[鹽]`, `{12:06 1N<B}`〘睡〙). A later time goes inside the first brackets (`98mg/dL⁸[19:32 冰炸豬油+…]`, `{17:51 2N>B}`[19:29 鹽+豬(少)]`). Several items are consecutive brackets, not nested (`[cin.BC][06:10 cin.鹽BC]`).
   - Doses stay on their own indented backtick lines.
   - A between-reading activity with no dose to hang on stays one continuation: ` - 12:38 〘(W+Bike)₁〙[鹽cf.]`.
-  - User notes stay on that same line, time inside the comment: `{17:49 0.8I<B}`<!-- 18:25 violent thinking --> and `98mg/dL⁸[…][鹽BC(cf.少)] <!-- 20:40 violent thinking -->`. A later coffee is `[22:07 鹽BC(cf.少)]` on the 21:18 BG line. Do not add ` - HH:MM` lines for these. AI comments stay in `bloodsugar_grok.md` on the same data line.
+  - User notes stay on that same line, time inside the comment: `{17:49 0.8I<B}`<!-- 18:25 violent thinking --> and `98mg/dL⁸[…][鹽BC(cf.少)] <!-- 20:40 violent thinking -->`. A later coffee is `[22:07 鹽BC(cf.少)]` on the 21:18 BG line. Do not add ` - HH:MM` lines for these.
 - Mental/physical notes as `<!--...-->` on the relevant line (e.g. `<!-- 10:57 violent thinking-->`).
-- **AI-written comments carry the model name** (user rule 2026-10-15): `<!-- <model>: ... -->`, e.g. `<!-- opus5.5: ok -->`. Comments without a prefix are the user's own. Never add a prefix to, or edit, the user's comments.
+- **Comments in `bloodsugar.md` are the user's own.** Never add a prefix to, or edit, them. (In the frozen archives, AI comments carry a model prefix, e.g. `<!-- opus5.6: ... -->`.)
 - Preserve existing entries; never rewrite history. Use the Edit tool with exact-match strings.
-- **Two log files (user rule 2026-11-08; comment file 2026-11-12):** `bloodsugar.md` = user data + user comments only; `bloodsugar_grok.md` = same data + AI comments (replaces `bloodsugar_claude.md`). Write every new entry to both; AI comments go only in `bloodsugar_grok.md`. Read `bloodsugar_grok.md` for context, and copy the user's own additions from `bloodsugar.md` into it.
+- **One log file (user rule 2026-12-24, replaces the two-file rule):** write every entry once, to `bloodsugar.md` = user data + user comments only, no AI comments. Lasting patterns go in `findings.md`; current advice and context go in `session_state.md`. Frozen archives, do not edit: `bloodsugar_ai_20261224.md` (data + AI comments to 2026-12-24), `bloodsugar_grok_20261219.md` (grok era).
 
 ## 5. Dose-advice workflow
 
